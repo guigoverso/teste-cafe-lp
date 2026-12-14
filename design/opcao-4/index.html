@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café especial em Campinas | Reserve sua mesa (Opção 4: Moído na Hora)</title>
+<meta name="description" content="Cafeteria artesanal em Campinas com grãos especiais moídos na hora. Reserve sua mesa pelo formulário ou WhatsApp em menos de um minuto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens: Opção 4, Moído na Hora ===== */
+:root{
+  --color-creme:#F2E8D5;
+  --color-tinta:#1A1A1A;          /* texto e bordas: 14.32:1 sobre o creme */
+  --color-laranja:#FF5A1F;        /* fundo/CTA, SEMPRE com texto #1A1A1A (5.58:1) */
+  --color-laranja-escuro:#C2410C; /* só selos pequenos com texto branco (5.18:1) */
+  --color-branco:#FFFFFF;
+  --font-display:"Archivo Black", "Arial Black", Impact, sans-serif;
+  --font-body:"Space Grotesk", system-ui, sans-serif;
+  --borda:3px solid var(--color-tinta);
+  --sombra-sm:4px 4px 0 var(--color-tinta);
+  --sombra:6px 6px 0 var(--color-tinta);
+  --sombra-lg:10px 10px 0 var(--color-tinta);
+  --raio:0;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px;
+  --space-6:32px; --space-7:48px; --space-8:64px; --space-9:96px; --space-10:128px;
+  --container:1280px;
+  --gutter:clamp(20px, 4vw, 48px);
+  --fs-h1:clamp(2.75rem, 11.4vw, 7.5rem); /* 44px@375 · 88px@768 · 120px@1440 */
+  --fs-h2:clamp(2.25rem, 6.4vw, 4.5rem);  /* 36 → 72 */
+  --fs-h3:clamp(1.375rem, 2.4vw, 1.875rem);/* 22 → 30 */
+  --fs-lead:clamp(1.125rem, 1.6vw, 1.375rem);
+  --fs-body:1.0625rem;  /* 17px */
+  --fs-small:0.875rem;  /* 14px */
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-creme);color:var(--color-tinta);font-family:var(--font-body);font-size:var(--fs-body);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-0.02em;line-height:.95;margin:0}
+h2{font-size:var(--fs-h2)}
+h3{font-size:var(--fs-h3);line-height:1.05}
+p{margin:0}
+.container{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--color-tinta);color:var(--color-creme);padding:8px 12px}
+.skip:focus{left:8px}
+
+/* Marcador de pendência: alto contraste em qualquer fundo */
+.tbc{background:var(--color-tinta);color:var(--color-creme);padding:0 .35em;font-weight:500;font-size:.9em;box-decoration-break:clone;-webkit-box-decoration-break:clone;white-space:normal}
+.secao--tinta .tbc{background:var(--color-creme);color:var(--color-tinta)}
+
+/* Foco visível */
+:focus-visible{outline:3px solid var(--color-tinta);outline-offset:3px}
+.secao--tinta :focus-visible,.rodape :focus-visible{outline-color:var(--color-creme)}
+
+/* ===== Seções ===== */
+.secao{border-top:var(--borda);padding:var(--space-9) 0}
+.secao--creme{background:var(--color-creme)}
+.secao--laranja{background:var(--color-laranja)}
+.secao--tinta{background:var(--color-tinta);color:var(--color-creme)}
+.secao__topo{display:grid;gap:var(--space-4);margin-bottom:var(--space-7);max-width:900px}
+.secao__sub{font-size:var(--fs-lead);font-weight:500;max-width:46ch}
+.etiqueta{display:inline-block;justify-self:start;font-family:var(--font-body);font-weight:700;font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.08em;border:var(--borda);padding:2px 10px;background:var(--color-creme);color:var(--color-tinta)}
+.secao--tinta .etiqueta{border-color:var(--color-creme)}
+
+/* ===== Botões ===== */
+.btn{--bg:var(--color-laranja);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;
+  font-family:var(--font-body);font-weight:700;font-size:1.0625rem;line-height:1.1;text-decoration:none;text-align:center;
+  background:var(--bg);color:var(--color-tinta);border:var(--borda);border-radius:var(--raio);box-shadow:var(--sombra-sm);cursor:pointer;
+  transition:transform .08s ease-out, box-shadow .08s ease-out, background-color .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--color-tinta)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--color-tinta)}
+.btn--sec{--bg:var(--color-creme)}
+.btn--tinta{--bg:var(--color-tinta);color:var(--color-creme)}
+.btn--lg{min-height:60px;padding:14px 28px;font-size:1.1875rem}
+.btn svg{width:22px;height:22px;flex:none}
+.btn[disabled]{cursor:progress;opacity:1;background:repeating-linear-gradient(-45deg,var(--color-laranja) 0 10px,#ff7a4a 10px 20px)}
+/* Botões dentro de seção escura: a sombra vira creme para continuar visível */
+.secao--tinta .btn{border-color:var(--color-creme);box-shadow:4px 4px 0 var(--color-creme)}
+.secao--tinta .btn:hover{box-shadow:6px 6px 0 var(--color-creme)}
+.secao--tinta .btn:active{box-shadow:0 0 0 var(--color-creme)}
+.botoes{display:flex;flex-wrap:wrap;gap:var(--space-4)}
+.link-seta{font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* ===== Fotos coladas no mural ===== */
+.foto{margin:0;border:var(--borda);box-shadow:var(--sombra);background:var(--color-tinta);transform:rotate(var(--rot,-1.5deg))}
+.foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:var(--ar,4/3);filter:contrast(1.08) saturate(1.15)}
+.foto--d{--rot:1.5deg}
+.secao--tinta .foto{border-color:var(--color-creme);box-shadow:6px 6px 0 var(--color-creme)}
+
+/* ===== Header ===== */
+.topo{position:sticky;top:0;z-index:40;background:var(--color-creme);border-bottom:var(--borda)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:72px}
+.logo{font-family:var(--font-display);text-transform:uppercase;font-size:1.05rem;text-decoration:none;border:var(--borda);padding:6px 10px;background:var(--color-laranja);line-height:1.1}
+.logo small{display:block;font-family:var(--font-body);font-size:.7rem;font-weight:700;letter-spacing:.04em}
+.menu{display:none;gap:var(--space-5);list-style:none;margin:0;padding:0;font-weight:700}
+.menu a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.menu a:hover{border-bottom-color:var(--color-tinta)}
+.topo .btn{min-height:44px;padding:8px 16px;font-size:1rem}
+@media (min-width:1024px){.menu{display:flex}}
+
+/* ===== Hero ===== */
+.hero{padding:var(--space-6) 0 var(--space-9);border-top:0}
+.hero__titulo{font-size:var(--fs-h1);line-height:.9;margin-bottom:var(--space-6)}
+.hero__titulo .linha{display:block}
+.hero__titulo .linha--destaque{display:inline-block;background:var(--color-laranja);border:var(--borda);box-shadow:var(--sombra);padding:.04em .12em .02em;margin-top:.12em}
+.hero__grid{display:grid;gap:var(--space-7);align-items:start}
+.hero__sub{font-size:var(--fs-lead);font-weight:500;max-width:40ch;margin-bottom:var(--space-5)}
+.selos{list-style:none;margin:var(--space-6) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--space-3)}
+.selos li{display:flex;align-items:center;gap:8px;border:var(--borda);background:var(--color-creme);padding:6px 12px;font-weight:700;font-size:.9375rem;line-height:1.3}
+.selos svg{width:20px;height:20px;flex:none}
+.hero__foto-wrap{position:relative;margin:0 var(--space-3) var(--space-5) 0}
+.hero__foto-wrap .foto{--ar:3/2;--rot:1.5deg}
+.selo{position:absolute;width:clamp(120px,16vw,168px);aspect-ratio:1;left:-18px;bottom:-34px;z-index:2}
+.selo__anel{width:100%;height:100%;display:block}
+.selo__centro{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.selo__centro svg{width:34%;height:34%}
+@media (min-width:900px){
+  .hero__grid{grid-template-columns:5fr 6fr;gap:var(--space-8)}
+  .selo{left:-56px;bottom:-40px}
+}
+
+/* ===== Marquee ===== */
+.faixa{background:var(--color-tinta);color:var(--color-laranja);border-top:var(--borda);border-bottom:var(--borda);overflow:hidden;padding:18px 0;white-space:nowrap}
+.faixa--laranja{background:var(--color-laranja);color:var(--color-tinta)}
+.faixa__trilho{display:inline-flex;will-change:transform}
+.faixa__grupo{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font-family:var(--font-display);text-transform:uppercase;font-size:clamp(1.5rem,3.4vw,2.75rem);line-height:1}
+.faixa__grupo span[aria-hidden]{font-size:.8em}
+
+/* ===== Experiência ===== */
+.exp__grid{display:grid;gap:var(--space-5)}
+.cartao{background:var(--color-creme);border:var(--borda);box-shadow:var(--sombra);padding:var(--space-5)}
+.cartao h3{margin-bottom:var(--space-3)}
+.cartao__icone{width:48px;height:48px;border:var(--borda);display:grid;place-items:center;background:var(--color-laranja);margin-bottom:var(--space-4)}
+.cartao__icone svg{width:26px;height:26px}
+.exp__fotos{display:grid;gap:var(--space-6);margin-top:var(--space-8);align-items:center}
+.exp__fotos .f1{--ar:16/7}
+.exp__fotos .f2,.exp__fotos .f3{--ar:4/5}
+.exp__fotos .f1 img{object-position:50% 100%} /* recorte: tira o letreiro de outro estabelecimento */
+@media (min-width:700px){.exp__grid{grid-template-columns:1fr 1fr}.exp__fotos{grid-template-columns:1fr 1fr}.exp__fotos .f1{grid-column:1 / -1}}
+@media (min-width:1100px){.exp__grid{grid-template-columns:repeat(4,1fr)}.exp__fotos{grid-template-columns:2fr 1fr 1fr}.exp__fotos .f1{grid-column:auto}}
+.secao__cta{margin-top:var(--space-8)}
+
+/* ===== Café ===== */
+.cafe__lista{list-style:none;margin:0;padding:0;display:grid;border:var(--borda);box-shadow:var(--sombra-lg);background:var(--color-creme)}
+.cafe__item{display:grid;grid-template-columns:auto 1fr;gap:var(--space-4) var(--space-5);padding:var(--space-6) var(--space-5);border-top:var(--borda)}
+.cafe__item:first-child{border-top:0}
+.cafe__num{font-family:var(--font-display);font-size:clamp(3rem,7vw,5.5rem);line-height:.8;background:var(--color-laranja);border:var(--borda);padding:.08em .12em;align-self:start}
+.cafe__item h3{margin-bottom:var(--space-2)}
+.cafe__fotos{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);margin-top:var(--space-8)}
+.cafe__fotos .c1{grid-column:1 / -1;--ar:16/9}
+.cafe__fotos .c2,.cafe__fotos .c3{--ar:1/1}
+.nota{margin-top:var(--space-6);border:3px dashed var(--color-tinta);padding:var(--space-4);font-weight:500;max-width:70ch}
+@media (min-width:900px){
+  .cafe__wrap{display:grid;grid-template-columns:7fr 5fr;gap:var(--space-8);align-items:start}
+  .cafe__fotos{margin-top:0}
+  .cafe__item{grid-template-columns:120px 1fr}
+}
+
+/* ===== Cardápio ===== */
+.cardapio__grid{display:grid;gap:var(--space-5)}
+.prato{background:var(--color-creme);color:var(--color-tinta);border:3px solid var(--color-creme);box-shadow:6px 6px 0 var(--color-laranja);padding:var(--space-5);display:grid;gap:var(--space-3);align-content:start}
+.prato__topo{display:flex;justify-content:space-between;gap:var(--space-3);align-items:baseline}
+.prato__preco{font-family:var(--font-display);white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;background:var(--color-laranja-escuro);color:var(--color-branco)}
+.cardapio__fotos{display:grid;gap:var(--space-6);margin-bottom:var(--space-7)}
+.cardapio__fotos .p1{--ar:3/2}
+.cardapio__fotos .p2{--ar:3/2}
+.cardapio__fotos .p2 img{object-position:30% 50%}
+@media (min-width:700px){.cardapio__grid{grid-template-columns:1fr 1fr}.cardapio__fotos{grid-template-columns:3fr 2fr}}
+@media (min-width:1100px){.cardapio__grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== Como reservar ===== */
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-5);counter-reset:p}
+.passo{background:var(--color-creme);border:var(--borda);box-shadow:var(--sombra);padding:var(--space-6) var(--space-5) var(--space-5);position:relative}
+.passo__n{font-family:var(--font-display);font-size:4.5rem;line-height:.8;display:block;margin-bottom:var(--space-4)}
+.passo h3{margin-bottom:var(--space-2)}
+@media (min-width:900px){.passos{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== Depoimentos (oculta) ===== */
+.oculta{border-top:var(--borda);padding:var(--space-6) 0;background:var(--color-creme)}
+.oculta .nota{margin:0;max-width:none}
+
+/* ===== FAQ ===== */
+.faq__lista{display:grid;gap:var(--space-3);max-width:960px}
+.faq details{border:var(--borda);background:var(--color-creme);box-shadow:var(--sombra-sm)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-4) var(--space-5);font-weight:700;font-size:1.125rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--font-display);font-size:1.75rem;line-height:1;flex:none;width:40px;height:40px;display:grid;place-items:center;border:var(--borda);background:var(--color-laranja)}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{border-bottom:var(--borda)}
+.faq details p{padding:var(--space-4) var(--space-5) var(--space-5)}
+
+/* ===== Formulário ===== */
+.form__wrap{display:grid;gap:var(--space-7);align-items:start}
+.ticket{background:var(--color-creme);border:var(--borda);box-shadow:var(--sombra-lg);position:relative}
+.ticket__cab{display:flex;justify-content:space-between;align-items:center;gap:var(--space-3);padding:var(--space-4) var(--space-5);border-bottom:3px dashed var(--color-tinta);font-family:var(--font-display);text-transform:uppercase}
+.ticket__cab span:last-child{font-family:var(--font-body);font-weight:700;font-size:var(--fs-small)}
+.ticket form{padding:var(--space-5);display:grid;gap:var(--space-4)}
+.campos{display:grid;gap:var(--space-4)}
+.campo{display:grid;gap:6px}
+.campo label,.campo .rotulo{font-weight:700;font-size:.9375rem}
+.campo label .opc{font-weight:400}
+.input,.select,.textarea{width:100%;min-height:52px;padding:12px 14px;font:500 1rem/1.3 var(--font-body);color:var(--color-tinta);background:var(--color-branco);border:var(--borda);border-radius:0;appearance:none;-webkit-appearance:none;transition:box-shadow .08s, transform .08s}
+.select{background-image:linear-gradient(45deg,transparent 50%,var(--color-tinta) 50%),linear-gradient(135deg,var(--color-tinta) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 15px) 50%;background-size:7px 7px;background-repeat:no-repeat;padding-right:44px}
+.textarea{min-height:110px;resize:vertical}
+.input:hover,.select:hover,.textarea:hover{box-shadow:var(--sombra-sm)}
+.input:focus,.select:focus,.textarea:focus{outline:none;background:#FFF8EC;box-shadow:var(--sombra-sm);transform:translate(-2px,-2px)}
+.input:focus-visible,.select:focus-visible,.textarea:focus-visible{outline:3px solid var(--color-laranja);outline-offset:0}
+.campo--erro .input,.campo--erro .select,.campo--erro .textarea{border-style:dashed;box-shadow:4px 4px 0 var(--color-laranja-escuro)}
+.erro{display:none;align-items:center;gap:6px;font-size:var(--fs-small);font-weight:700;color:var(--color-tinta)}
+.erro::before{content:"!";display:inline-grid;place-items:center;width:20px;height:20px;background:var(--color-laranja-escuro);color:var(--color-branco);font-family:var(--font-display);font-size:.75rem;flex:none}
+.campo--erro .erro{display:flex}
+.ajuda{font-size:var(--fs-small)}
+.check{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:.9375rem}
+.check input{appearance:none;-webkit-appearance:none;width:28px;height:28px;margin:0;border:var(--borda);background:var(--color-branco);cursor:pointer;display:grid;place-items:center}
+.check input:checked{background:var(--color-laranja)}
+.check input:checked::after{content:"";width:12px;height:7px;border-left:3px solid var(--color-tinta);border-bottom:3px solid var(--color-tinta);transform:rotate(-45deg) translate(1px,-1px)}
+.check input:focus-visible{outline:3px solid var(--color-tinta);outline-offset:3px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.aviso{border:var(--borda);padding:var(--space-4);font-weight:500;display:none}
+.aviso--ok{background:var(--color-laranja)}
+.aviso--erro{background:var(--color-creme);border-style:dashed}
+.aviso.visivel{display:grid;gap:var(--space-3)}
+.form__lado{display:grid;gap:var(--space-6)}
+.form__lado .foto{--ar:4/5;max-width:420px}
+.info{background:var(--color-tinta);color:var(--color-creme);border:var(--borda);padding:var(--space-5);font-weight:500}
+.info .tbc{background:var(--color-creme);color:var(--color-tinta)}
+@media (min-width:700px){.campos{grid-template-columns:1fr 1fr}.campo--cheio{grid-column:1 / -1}}
+@media (min-width:1024px){.form__wrap{grid-template-columns:7fr 4fr;gap:var(--space-8)}}
+
+/* ===== Localização ===== */
+.local__grid{display:grid;gap:var(--space-7)}
+.dados{list-style:none;margin:0;padding:0;border:var(--borda);box-shadow:var(--sombra);background:var(--color-creme)}
+.dados li{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-3);padding:var(--space-4) var(--space-5);border-top:var(--borda)}
+.dados li:first-child{border-top:0}
+.dados strong{font-family:var(--font-display);text-transform:uppercase;font-weight:400}
+.mapa{aspect-ratio:16/10;border:var(--borda);box-shadow:var(--sombra);background:
+  repeating-linear-gradient(0deg,transparent 0 38px,rgba(26,26,26,.12) 38px 41px),
+  repeating-linear-gradient(90deg,transparent 0 38px,rgba(26,26,26,.12) 38px 41px),#E9DCC2;display:grid;place-items:center;text-align:center;padding:var(--space-5);font-weight:700}
+.local__foto{--ar:3/2}
+.local__grid>*{min-width:0}
+@media (min-width:480px){.dados li{grid-template-columns:130px minmax(0,1fr)}}
+@media (min-width:900px){.local__grid{grid-template-columns:1fr 1fr}}
+
+/* ===== CTA final ===== */
+.cta-final{padding:var(--space-10) 0}
+.cta-final__grid{display:grid;gap:var(--space-7);align-items:center}
+.cta-final h2{font-size:clamp(2.5rem,7.6vw,6.25rem)}
+.cta-final .foto{--ar:4/3}
+@media (min-width:1024px){.cta-final__grid{grid-template-columns:3fr 2fr}}
+
+/* ===== Rodapé ===== */
+.rodape{background:var(--color-tinta);color:var(--color-creme);border-top:var(--borda);padding:var(--space-8) 0 var(--space-7)}
+.rodape .container{display:grid;gap:var(--space-6)}
+.rodape__marca{font-family:var(--font-display);text-transform:uppercase;font-size:1.5rem;line-height:1.1}
+.rodape ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rodape .tbc{background:var(--color-creme);color:var(--color-tinta)}
+.rodape__creditos{font-size:var(--fs-small);border-top:2px solid var(--color-creme);padding-top:var(--space-5)}
+@media (min-width:900px){.rodape .container{grid-template-columns:2fr 1fr 1fr}.rodape__creditos{grid-column:1 / -1}}
+
+/* ===== WhatsApp flutuante (desktop) e barra fixa (mobile) ===== */
+.wa-flutuante{position:fixed;right:24px;bottom:24px;z-index:50;display:none}
+.barra-mobile{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--color-creme);border-top:var(--borda)}
+.barra-mobile .btn{min-height:48px;padding:8px 10px;box-shadow:3px 3px 0 var(--color-tinta)}
+body{padding-bottom:76px}
+@media (min-width:768px){.barra-mobile{display:none}body{padding-bottom:0}.wa-flutuante{display:inline-flex}}
+
+/* ===== Movimento reduzido: tudo estático ===== */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .btn:hover,.input:focus,.select:focus,.textarea:focus{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-xicara" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 2h2a2.5 2.5 0 0 1 0 5h-2M8 3v3M12 3v3"/></symbol>
+  <symbol id="i-grao" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4"><ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(30 12 12)"/><path d="M9 5.5c3 3 0 8 4 13"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" d="M3.5 6h17v14h-17zM3.5 10.5h17M8 3v5M16 3v5"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></symbol>
+  <symbol id="i-dois" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="8" cy="8" r="3.2"/><circle cx="16.5" cy="8" r="3.2"/><path d="M2.5 20c.5-4 2.7-6 5.5-6s5 2 5.5 6M11.5 15.2c1.2-.8 2.9-1.2 5-1.2 2.8 0 5 2 5.5 6"/></g></symbol>
+  <symbol id="i-grupo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9" r="2.4"/><circle cx="19" cy="9" r="2.4"/><path d="M6.5 20c.4-4 2.5-6.5 5.5-6.5s5.1 2.5 5.5 6.5M1.5 18c.3-2.6 1.6-4.2 3.5-4.2M22.5 18c-.3-2.6-1.6-4.2-3.5-4.2"/></g></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" d="M4 5h16v10H4zM2 19h20"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" d="m4.5 12.5 5 5 10-11"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="container">
+    <a class="logo" href="#hero" aria-label="Início, nome da cafeteria a confirmar">[CONFIRMAR: nome]<small>CAFÉ ESPECIAL · CAMPINAS</small></a>
+    <nav aria-label="Seções">
+      <ul class="menu">
+        <li><a href="#experiencia">O lugar</a></li>
+        <li><a href="#cafe">O café</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li><a href="#localizacao">Onde estamos</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#formulario">Reservar minha mesa</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ========== HERO ========== -->
+<section id="hero" class="secao secao--creme hero" aria-labelledby="hero-h1">
+  <div class="container">
+    <h1 id="hero-h1" class="hero__titulo" aria-label="Café especial, moído na hora. Sua mesa, garantida.">
+      <span class="linha" data-split>Café especial, moído na hora.</span>
+      <span class="linha linha--destaque" data-split>Sua mesa, garantida.</span>
+    </h1>
+    <div class="hero__grid">
+      <div>
+        <p class="hero__sub">Grãos selecionados, preparo artesanal e um lugar feito para ficar, em <span class="tbc">[CONFIRMAR: bairro]</span>, Campinas. Reserve em menos de um minuto.</p>
+        <div class="botoes">
+          <a class="btn btn--lg" href="#formulario">Reservar minha mesa</a>
+          <a class="btn btn--sec btn--lg" href="#confirmar-whatsapp" title="Link wa.me a confirmar: https://wa.me/55[DDD+número]?text=Olá! Quero reservar uma mesa."><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar pelo WhatsApp</a>
+        </div>
+        <ul class="selos" aria-label="Destaques">
+          <li><svg aria-hidden="true"><use href="#i-grao"/></svg>Grãos especiais <span class="tbc">[CONFIRMAR: pontuação]</span></li>
+          <li><svg aria-hidden="true"><use href="#i-xicara"/></svg>Métodos filtrados e espresso</li>
+          <li><svg aria-hidden="true"><use href="#i-cal"/></svg>Reserva por formulário ou WhatsApp</li>
+        </ul>
+      </div>
+      <div class="hero__foto-wrap">
+        <figure class="foto">
+          <img src="../assets/candidatas/hero-1-pixabay-2306471.jpg" width="1280" height="853" alt="Cappuccino com desenho de coração na espuma, em xícara azul sobre mesa de madeira, ao lado de um caderno aberto" fetchpriority="high">
+        </figure>
+        <div class="selo" aria-hidden="true">
+          <svg class="selo__anel" viewBox="0 0 200 200">
+            <defs><path id="selo-circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+            <circle cx="100" cy="100" r="97" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="5"/>
+            <circle cx="100" cy="100" r="50" fill="#F2E8D5" stroke="#1A1A1A" stroke-width="5"/>
+            <text font-family="Space Grotesk, sans-serif" font-weight="700" font-size="19.5" letter-spacing="2.6" fill="#1A1A1A">
+              <textPath href="#selo-circ">RESERVE EM 1 MINUTO ✱ RESERVE EM 1 MINUTO ✱</textPath>
+            </text>
+          </svg>
+          <div class="selo__centro"><svg><use href="#i-xicara"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAIXA (marquee 1) ========== -->
+<div class="faixa" data-marquee>
+  <div class="faixa__trilho">
+    <p class="faixa__grupo">
+      <span>Moído na hora</span><span aria-hidden="true">✱</span>
+      <span>Torra fresca</span><span aria-hidden="true">✱</span>
+      <span>Brunch</span><span aria-hidden="true">✱</span>
+      <span>Sua mesa garantida</span><span aria-hidden="true">✱</span>
+    </p>
+  </div>
+</div>
+
+<!-- ========== EXPERIÊNCIA ========== -->
+<section id="experiencia" class="secao secao--laranja" aria-labelledby="exp-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">O lugar</span>
+      <h2 id="exp-h2">Um lugar para sentar, conversar e ficar mais um pouco</h2>
+      <p class="secao__sub">Do café da manhã sem pressa ao encontro com os amigos no fim de semana.</p>
+    </div>
+    <div class="exp__grid">
+      <article class="cartao">
+        <div class="cartao__icone" aria-hidden="true"><svg><use href="#i-sol"/></svg></div>
+        <h3>Café da manhã e brunch</h3>
+        <p>Comece o dia com calma: café coado na hora e <span class="tbc">[CONFIRMAR: itens do cardápio, ex. pão de fermentação natural, pão de queijo]</span>.</p>
+      </article>
+      <article class="cartao">
+        <div class="cartao__icone" aria-hidden="true"><svg><use href="#i-dois"/></svg></div>
+        <h3>Encontros a dois</h3>
+        <p>Mesa tranquila, boa luz e um café para dividir a conversa.</p>
+      </article>
+      <article class="cartao">
+        <div class="cartao__icone" aria-hidden="true"><svg><use href="#i-grupo"/></svg></div>
+        <h3>Amigos e família</h3>
+        <p>Grupos de até <span class="tbc">[CONFIRMAR: capacidade máxima]</span> pessoas, com mesas reservadas.</p>
+      </article>
+      <article class="cartao">
+        <div class="cartao__icone" aria-hidden="true"><svg><use href="#i-note"/></svg></div>
+        <h3>Trabalho e reuniões</h3>
+        <p><span class="tbc">[CONFIRMAR: Wi-Fi e tomadas disponíveis]</span> para uma reunião informal ou uma tarde de foco.</p>
+      </article>
+    </div>
+    <div class="exp__fotos">
+      <figure class="foto f1"><img src="../assets/candidatas/experiencia-1-pixabay-2606316.jpg" width="1280" height="960" loading="lazy" alt="Amigos conversando em mesas de madeira na calçada de uma cafeteria, sob guarda-sóis"></figure>
+      <figure class="foto foto--d f2"><img src="../assets/candidatas/experiencia-2-pixabay-2562021.jpg" width="853" height="1280" loading="lazy" alt="Casal tomando café juntos em uma mesa de cafeteria"></figure>
+      <figure class="foto f3"><img src="../assets/candidatas/experiencia-3-pixabay-4222025.jpg" width="946" height="1280" loading="lazy" alt="Pessoa trabalhando no notebook com uma xícara de café ao lado"></figure>
+    </div>
+    <div class="secao__cta"><a class="btn btn--sec btn--lg" href="#formulario">Escolher data e horário</a></div>
+  </div>
+</section>
+
+<!-- ========== CAFÉ ========== -->
+<section id="cafe" class="secao secao--creme" aria-labelledby="cafe-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">O café</span>
+      <h2 id="cafe-h2">O que tem de especial na sua xícara</h2>
+      <p class="secao__sub">Você não precisa entender de café. A gente explica e ajuda a escolher.</p>
+    </div>
+    <div class="cafe__wrap">
+      <div>
+        <ol class="cafe__lista">
+          <li class="cafe__item"><span class="cafe__num" aria-hidden="true">01</span><div><h3>Grãos selecionados</h3><p>Cafés especiais de <span class="tbc">[CONFIRMAR: origens/regiões]</span> com <span class="tbc">[CONFIRMAR: pontuação]</span> pontos na avaliação sensorial.</p></div></li>
+          <li class="cafe__item"><span class="cafe__num" aria-hidden="true">02</span><div><h3>Torra fresca</h3><p><span class="tbc">[CONFIRMAR: torra própria ou torrefador parceiro]</span>, em lotes pequenos, para preservar aroma e doçura.</p></div></li>
+          <li class="cafe__item"><span class="cafe__num" aria-hidden="true">03</span><div><h3>Moído na hora</h3><p>Cada xícara é moída e preparada no momento do pedido.</p></div></li>
+          <li class="cafe__item"><span class="cafe__num" aria-hidden="true">04</span><div><h3>Do seu jeito</h3><p>Espresso, cappuccino ou filtrados como <span class="tbc">[CONFIRMAR: métodos disponíveis]</span>. Conte o que você gosta, mais encorpado ou mais frutado, e o barista sugere.</p></div></li>
+        </ol>
+        <p class="nota">Não toma café? <span class="tbc">[CONFIRMAR: chás, chocolate quente, sucos, opções sem cafeína]</span></p>
+        <div class="secao__cta"><a class="btn btn--lg" href="#formulario">Reservar e provar</a></div>
+      </div>
+      <div class="cafe__fotos">
+        <figure class="foto c1"><img src="../assets/candidatas/cafe-1-pixabay-2592338.jpg" width="1280" height="853" loading="lazy" alt="Barista preparando cafés filtrados no balcão"></figure>
+        <figure class="foto foto--d c2"><img src="../assets/candidatas/cafe-2-pixabay-1341259.jpg" width="1280" height="853" loading="lazy" alt="Grãos de café torrados em close"></figure>
+        <figure class="foto c3"><img src="../assets/candidatas/cafe-3-pixabay-2929825.jpg" width="1280" height="960" loading="lazy" alt="Espresso sendo extraído na máquina"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CARDÁPIO ========== -->
+<section id="cardapio" class="secao secao--tinta" aria-labelledby="card-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">Cardápio</span>
+      <h2 id="card-h2">Para acompanhar o café</h2>
+      <p class="secao__sub">Doces, salgados e opções para quem tem restrição alimentar.</p>
+    </div>
+    <div class="cardapio__fotos">
+      <figure class="foto p1"><img src="../assets/candidatas/cardapio-1-pixabay-3394433.jpg" width="1280" height="853" loading="lazy" alt="Mesa de café da manhã vista de cima, com croissant, pães, doces e uma xícara de café"></figure>
+      <figure class="foto foto--d p2"><img src="../assets/candidatas/cardapio-2-pixabay-2760064.jpg" width="1280" height="495" loading="lazy" alt="Fatia de bolo ao lado de uma xícara de café"></figure>
+    </div>
+    <div class="cardapio__grid">
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 1]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p><div class="tags"><span class="tag">sem glúten?</span></div></article>
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 2]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p><div class="tags"><span class="tag">vegano?</span></div></article>
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 3]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p><div class="tags"><span class="tag">sem lactose?</span></div></article>
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 4]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p></article>
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 5]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p></article>
+      <article class="prato"><div class="prato__topo"><h3>[CONFIRMAR: item 6]</h3><span class="prato__preco">R$ [—]</span></div><p>[CONFIRMAR: descrição curta]</p></article>
+    </div>
+    <p class="nota" style="border-color:var(--color-creme)">Selos "sem glúten", "sem lactose" e "vegano" só nos itens confirmados pelo cliente. Preço opcional.</p>
+    <div class="secao__cta botoes">
+      <a class="btn btn--sec btn--lg" href="#confirmar-cardapio">Ver cardápio completo</a>
+      <a class="btn btn--lg" href="#formulario">Reservar minha mesa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COMO RESERVAR ========== -->
+<section id="como-reservar" class="secao secao--laranja" aria-labelledby="como-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">Reserva</span>
+      <h2 id="como-h2">Reservar leva menos de um minuto</h2>
+      <p class="secao__sub">Escolha o canal que preferir.</p>
+    </div>
+    <ol class="passos">
+      <li class="passo"><span class="passo__n" aria-hidden="true">1</span><h3>Escolha data, horário e pessoas</h3><p>No formulário abaixo, ou mande uma mensagem no WhatsApp.</p></li>
+      <li class="passo"><span class="passo__n" aria-hidden="true">2</span><h3>Receba a confirmação</h3><p>Pelo WhatsApp ou e-mail em até <span class="tbc">[CONFIRMAR: prazo de resposta]</span>.</p></li>
+      <li class="passo"><span class="passo__n" aria-hidden="true">3</span><h3>Chegue e aproveite</h3><p>Sua mesa fica reservada por <span class="tbc">[CONFIRMAR: tolerância de atraso]</span>.</p></li>
+    </ol>
+    <p class="nota">Política de reservas: <span class="tbc">[CONFIRMAR: dias/horários que aceitam reserva, mínimo/máximo de pessoas, se cobra sinal]</span></p>
+    <div class="secao__cta botoes">
+      <a class="btn btn--sec btn--lg" href="#formulario">Preencher formulário</a>
+      <a class="btn btn--tinta btn--lg" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DEPOIMENTOS (fora até haver depoimentos reais) ========== -->
+<aside id="depoimentos" class="oculta" aria-label="Aviso do mockup sobre a seção de depoimentos">
+  <div class="container">
+    <p class="nota"><strong>Seção "Quem já sentou com a gente": oculta neste mockup.</strong> Só entra com 3 depoimentos reais autorizados, nota e total de avaliações no Google <span class="tbc">[CONFIRMAR]</span>. Sem eles, a seção sai da página.</p>
+  </div>
+</aside>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" class="secao secao--creme faq" aria-labelledby="faq-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">Dúvidas</span>
+      <h2 id="faq-h2">Perguntas frequentes</h2>
+    </div>
+    <div class="faq__lista">
+      <details><summary>Preciso reservar ou posso chegar sem reserva?</summary><p>Pode chegar sem reserva, mas nos fins de semana e feriados a casa costuma encher. Com reserva, sua mesa fica garantida. <span class="tbc">[CONFIRMAR]</span></p></details>
+      <details><summary>Para quantas pessoas posso reservar?</summary><p>De <span class="tbc">[CONFIRMAR: mínimo]</span> a <span class="tbc">[CONFIRMAR: máximo]</span> pessoas pelo formulário. Para grupos maiores ou eventos, fale com a gente pelo WhatsApp.</p></details>
+      <details><summary>Quanto tempo a mesa fica reservada se eu atrasar?</summary><p><span class="tbc">[CONFIRMAR: tolerância]</span></p></details>
+      <details><summary>Como cancelo ou altero minha reserva?</summary><p>Pelo WhatsApp <span class="tbc">[CONFIRMAR: número]</span>, com pelo menos <span class="tbc">[CONFIRMAR: antecedência]</span> de antecedência.</p></details>
+      <details><summary>Tem opções sem glúten, sem lactose ou veganas?</summary><p><span class="tbc">[CONFIRMAR]</span></p></details>
+      <details><summary>Não tomo café. Tem outras opções?</summary><p><span class="tbc">[CONFIRMAR: chás, chocolate quente, sucos, descafeinado]</span></p></details>
+      <details><summary>Tem estacionamento?</summary><p><span class="tbc">[CONFIRMAR: estacionamento próprio, conveniado ou rua]</span></p></details>
+      <details><summary>Aceita pets?</summary><p><span class="tbc">[CONFIRMAR]</span></p></details>
+      <details><summary>Tem Wi-Fi e tomadas para trabalhar?</summary><p><span class="tbc">[CONFIRMAR]</span></p></details>
+      <details><summary>Vocês vendem café em grãos para levar?</summary><p><span class="tbc">[CONFIRMAR]</span></p></details>
+    </div>
+    <div class="secao__cta"><a class="btn btn--sec btn--lg" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ainda tem dúvida? Fale no WhatsApp</a></div>
+  </div>
+</section>
+
+<!-- ========== FORMULÁRIO ========== -->
+<section id="formulario" class="secao secao--laranja" aria-labelledby="form-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">Reserva</span>
+      <h2 id="form-h2">Reserve sua mesa</h2>
+      <p class="secao__sub">Preencha os dados e confirmamos sua reserva pelo WhatsApp ou e-mail. Prefere conversar? Chame no WhatsApp.</p>
+    </div>
+    <div class="form__wrap">
+      <div class="ticket">
+        <div class="ticket__cab"><span>Pedido de reserva</span><span>Confirmado pela equipe</span></div>
+        <form id="form-reserva" novalidate>
+          <div class="campos">
+            <div class="campo campo--cheio" data-campo="nome">
+              <label for="f-nome">Nome</label>
+              <input class="input" id="f-nome" name="nome" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="e-nome">
+              <span class="erro" id="e-nome">Digite seu nome (2 a 80 letras).</span>
+            </div>
+            <div class="campo" data-campo="whatsapp">
+              <label for="f-wa">WhatsApp</label>
+              <input class="input" id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(19) 90000-0000" required aria-describedby="e-wa">
+              <span class="erro" id="e-wa">Informe um número com DDD (10 ou 11 dígitos).</span>
+            </div>
+            <div class="campo" data-campo="email">
+              <label for="f-email">E-mail <span class="opc">(opcional)</span></label>
+              <input class="input" id="f-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="e-email">
+              <span class="erro" id="e-email">Confira o formato do e-mail.</span>
+            </div>
+            <div class="campo" data-campo="data">
+              <label for="f-data">Data</label>
+              <input class="input" id="f-data" name="data" type="date" required aria-describedby="e-data">
+              <span class="erro" id="e-data">Escolha uma data a partir de hoje.</span>
+            </div>
+            <div class="campo" data-campo="horario">
+              <label for="f-hora">Horário</label>
+              <select class="select" id="f-hora" name="horario" required aria-describedby="e-hora h-hora">
+                <option value="">Selecione</option>
+                <option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option>
+              </select>
+              <span class="ajuda" id="h-hora">Exemplo: horários reais <span class="tbc">[CONFIRMAR]</span></span>
+              <span class="erro" id="e-hora">Escolha um horário.</span>
+            </div>
+            <div class="campo" data-campo="pessoas">
+              <label for="f-pessoas">Número de pessoas</label>
+              <select class="select" id="f-pessoas" name="pessoas" required aria-describedby="e-pessoas h-pessoas">
+                <option value="">Selecione</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+                <option value="mais">Mais de 8</option>
+              </select>
+              <span class="ajuda" id="h-pessoas">Máximo por reserva <span class="tbc">[CONFIRMAR, ex. 8]</span></span>
+              <span class="erro" id="e-pessoas">Escolha o número de pessoas.</span>
+            </div>
+            <div class="campo" data-campo="ocasiao">
+              <label for="f-ocasiao">Ocasião <span class="opc">(opcional)</span></label>
+              <select class="select" id="f-ocasiao" name="ocasiao">
+                <option value="">Selecione</option>
+                <option>Café/brunch</option><option>Encontro</option><option>Aniversário</option><option>Trabalho/reunião</option><option>Outro</option>
+              </select>
+            </div>
+            <div class="campo campo--cheio" id="aviso-grupo" hidden>
+              <p class="nota" style="margin:0">Para grupos maiores, <a class="link-seta" href="#confirmar-whatsapp">fale pelo WhatsApp</a>.</p>
+            </div>
+            <div class="campo campo--cheio" data-campo="obs">
+              <label for="f-obs">Observações <span class="opc">(opcional)</span></label>
+              <textarea class="textarea" id="f-obs" name="observacoes" maxlength="500" aria-describedby="h-obs" placeholder="Ex.: restrição alimentar, cadeira para bebê, preferência por área externa"></textarea>
+              <span class="ajuda" id="h-obs"><span id="obs-cont">0</span>/500 caracteres</span>
+            </div>
+            <div class="hp" aria-hidden="true"><label for="f-site">Não preencha</label><input id="f-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+            <div class="campo campo--cheio" data-campo="lgpd">
+              <label class="check"><input type="checkbox" id="f-lgpd" name="lgpd" required aria-describedby="e-lgpd"><span>Concordo com o uso dos meus dados para confirmar a reserva, conforme a <a href="#confirmar-politica">Política de privacidade</a>.</span></label>
+              <span class="erro" id="e-lgpd">Marque para podermos confirmar sua reserva.</span>
+            </div>
+          </div>
+          <button class="btn btn--lg" type="submit" id="f-enviar">Solicitar reserva</button>
+          <div class="aviso aviso--ok" id="aviso-ok" role="status">
+            <p><strong>Pedido de reserva recebido!</strong> Vamos confirmar pelo WhatsApp em até <span class="tbc">[CONFIRMAR: prazo]</span>. Se preferir, fale com a gente agora pelo WhatsApp.</p>
+            <div><a class="btn btn--sec" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a></div>
+          </div>
+          <div class="aviso aviso--erro" id="aviso-erro" role="alert">
+            <p>Não conseguimos enviar seu pedido agora. Tente de novo em instantes ou reserve pelo WhatsApp.</p>
+            <div><a class="btn" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar pelo WhatsApp</a></div>
+          </div>
+        </form>
+      </div>
+      <div class="form__lado">
+        <figure class="foto foto--d"><img src="../assets/candidatas/formulario-1-pixabay-598316.jpg" width="960" height="1280" loading="lazy" alt="Duas xícaras de cappuccino com latte art vistas de cima, sobre mesa de madeira"></figure>
+        <p class="info">Reservas de <span class="tbc">[CONFIRMAR: dias e horários aceitos]</span>. Grupos acima de <span class="tbc">[CONFIRMAR]</span> pessoas: fale pelo WhatsApp.</p>
+        <a class="btn btn--sec btn--lg" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== LOCALIZAÇÃO ========== -->
+<section id="localizacao" class="secao secao--creme" aria-labelledby="loc-h2">
+  <div class="container">
+    <div class="secao__topo">
+      <span class="etiqueta">Endereço</span>
+      <h2 id="loc-h2">Onde estamos</h2>
+      <p class="secao__sub"><span class="tbc">[CONFIRMAR: bairro]</span>, Campinas – SP</p>
+    </div>
+    <div class="local__grid">
+      <div>
+        <ul class="dados">
+          <li><strong>Endereço</strong><span class="tbc">[CONFIRMAR: rua, número, bairro, CEP]</span></li>
+          <li><strong>Horários</strong><span><span class="tbc">[CONFIRMAR: seg. a sex.]</span><br><span class="tbc">[CONFIRMAR: sábado]</span><br><span class="tbc">[CONFIRMAR: domingo e feriados]</span></span></li>
+          <li><strong>Estacionar</strong><span class="tbc">[CONFIRMAR]</span></li>
+          <li><strong>Acesso</strong><span class="tbc">[CONFIRMAR: acessibilidade]</span></li>
+        </ul>
+        <div class="secao__cta botoes">
+          <a class="btn btn--sec btn--lg" href="#confirmar-maps">Como chegar</a>
+          <a class="btn btn--lg" href="#formulario">Reservar minha mesa</a>
+        </div>
+      </div>
+      <div style="display:grid;gap:var(--space-6)">
+        <div class="mapa" role="img" aria-label="Espaço reservado para o mapa">Mapa do Google<br>[CONFIRMAR: endereço]</div>
+        <figure class="foto local__foto"><img src="../assets/candidatas/localizacao-1-pixabay-6919896.jpg" width="1280" height="822" loading="lazy" alt="Entrada com banco de madeira e muitas plantas, à luz do dia (foto provisória)"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAIXA (marquee 2, sentido inverso) ========== -->
+<div class="faixa faixa--laranja" data-marquee data-reverso>
+  <div class="faixa__trilho">
+    <p class="faixa__grupo">
+      <span>Sua mesa garantida</span><span aria-hidden="true">✱</span>
+      <span>Brunch</span><span aria-hidden="true">✱</span>
+      <span>Torra fresca</span><span aria-hidden="true">✱</span>
+      <span>Moído na hora</span><span aria-hidden="true">✱</span>
+    </p>
+  </div>
+</div>
+
+<!-- ========== CTA FINAL ========== -->
+<section id="cta-final" class="secao secao--tinta cta-final" aria-labelledby="cta-h2">
+  <div class="container cta-final__grid">
+    <div>
+      <h2 id="cta-h2">O café está passando. Sua mesa está esperando.</h2>
+      <p class="secao__sub" style="margin:var(--space-5) 0 var(--space-6)">Reserve agora e chegue só para aproveitar.</p>
+      <div class="botoes">
+        <a class="btn btn--lg" href="#formulario">Reservar minha mesa</a>
+        <a class="btn btn--sec btn--lg" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+      </div>
+    </div>
+    <figure class="foto foto--d"><img src="../assets/candidatas/cta-final-1-pixabay-2235370.jpg" width="1280" height="853" loading="lazy" alt="Café sendo servido em uma xícara, com vapor, sobre fundo escuro"></figure>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== RODAPÉ ========== -->
+<footer id="rodape" class="rodape">
+  <div class="container">
+    <div>
+      <p class="rodape__marca">[CONFIRMAR: nome da cafeteria]</p>
+      <p style="margin-top:12px"><span class="tbc">[CONFIRMAR: endereço resumido]</span><br><span class="tbc">[CONFIRMAR: horários resumidos]</span></p>
+    </div>
+    <ul aria-label="Contato">
+      <li><a href="#confirmar-instagram">Instagram <span class="tbc">[CONFIRMAR: @perfil]</span></a></li>
+      <li><a href="#confirmar-whatsapp">WhatsApp <span class="tbc">[CONFIRMAR]</span></a></li>
+      <li><a href="#confirmar-email">E-mail <span class="tbc">[CONFIRMAR]</span></a></li>
+    </ul>
+    <ul aria-label="Institucional">
+      <li><a href="#confirmar-politica">Política de privacidade</a></li>
+      <li>CNPJ <span class="tbc">[CONFIRMAR, opcional]</span></li>
+      <li>© 2026 <span class="tbc">[CONFIRMAR: nome da cafeteria]</span>. Todos os direitos reservados.</li>
+    </ul>
+    <p class="rodape__creditos">Fotos: Pixabay (Pixabay Content License), por Engin_Akyurt, StockSnap, monicore, 51581, hoho86, StephanieAlbert, pixel2013, SnapwireSnaps, Bernhard_Schuermann e coyot. Detalhes em credits.json.</p>
+  </div>
+</footer>
+
+<a class="btn wa-flutuante" href="#confirmar-whatsapp" aria-label="Reservar pelo WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+<nav class="barra-mobile" aria-label="Ações rápidas">
+  <a class="btn" href="#formulario">Reservar</a>
+  <a class="btn btn--sec" href="#confirmar-whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+
+<!-- ===== Formulário: validação de demonstração (sem envio real) ===== -->
+<script>
+(function(){
+  const f = document.getElementById('form-reserva');
+  const hoje = new Date(); hoje.setHours(0,0,0,0);
+  const iso = d => d.toISOString().slice(0,10);
+  const dataEl = document.getElementById('f-data');
+  dataEl.min = iso(hoje);
+  const max = new Date(hoje); max.setDate(max.getDate()+60); dataEl.max = iso(max); // 60 dias: [CONFIRMAR]
+
+  // máscara (XX) XXXXX-XXXX
+  const wa = document.getElementById('f-wa');
+  wa.addEventListener('input', () => {
+    const d = wa.value.replace(/\D/g,'').slice(0,11);
+    let v = d;
+    if (d.length > 2) v = '(' + d.slice(0,2) + ') ' + d.slice(2);
+    if (d.length > 6) v = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length === 11 ? 7 : 6) + '-' + d.slice(d.length === 11 ? 7 : 6);
+    wa.value = v;
+  });
+
+  const pessoas = document.getElementById('f-pessoas');
+  pessoas.addEventListener('change', () => { document.getElementById('aviso-grupo').hidden = pessoas.value !== 'mais'; });
+
+  const obs = document.getElementById('f-obs');
+  obs.addEventListener('input', () => { document.getElementById('obs-cont').textContent = obs.value.length; });
+
+  const regras = {
+    nome: v => /^[A-Za-zÀ-ÿ' -]{2,80}$/.test(v.trim()),
+    whatsapp: v => { const n = v.replace(/\D/g,''); return n.length === 10 || n.length === 11; },
+    email: v => !v || (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) && v.length <= 120),
+    data: v => !!v && v >= dataEl.min && v <= dataEl.max,
+    horario: v => !!v,
+    pessoas: v => !!v && v !== 'mais',
+    lgpd: (v, el) => el.checked
+  };
+  const mapa = { nome:'f-nome', whatsapp:'f-wa', email:'f-email', data:'f-data', horario:'f-hora', pessoas:'f-pessoas', lgpd:'f-lgpd' };
+
+  function valida(campo){
+    const el = document.getElementById(mapa[campo]);
+    const ok = regras[campo](el.value, el);
+    el.closest('.campo').classList.toggle('campo--erro', !ok);
+    el.setAttribute('aria-invalid', String(!ok));
+    return ok;
+  }
+  Object.keys(mapa).forEach(c => document.getElementById(mapa[c]).addEventListener('blur', () => { if (document.getElementById(mapa[c]).value || c==='lgpd') valida(c); }));
+
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('aviso-ok').classList.remove('visivel');
+    document.getElementById('aviso-erro').classList.remove('visivel');
+    const falhas = Object.keys(mapa).filter(c => !valida(c));
+    if (falhas.length) { document.getElementById(mapa[falhas[0]]).focus(); return; }
+    if (document.getElementById('f-site').value) return; // honeypot
+    const b = document.getElementById('f-enviar');
+    b.disabled = true; b.textContent = 'Enviando...';
+    // Mockup: simula o POST. Segure Shift ao enviar para ver o estado de erro.
+    const simulaErro = e.submitter && window.__shift;
+    setTimeout(() => {
+      b.disabled = false; b.textContent = 'Solicitar reserva';
+      document.getElementById(simulaErro ? 'aviso-erro' : 'aviso-ok').classList.add('visivel');
+    }, 900);
+  });
+  addEventListener('keydown', e => { if (e.key === 'Shift') window.__shift = true; });
+  addEventListener('keyup', e => { if (e.key === 'Shift') window.__shift = false; });
+})();
+</script>
+
+<!-- ===== Movimento: anime.js (ESM via CDN, só no mockup) ===== -->
+<script type="module">
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduz) {
+  try {
+    const { animate, stagger, splitText } = await import('https://cdn.jsdelivr.net/npm/animejs/+esm');
+
+    // 1. H1 letra a letra: único texto dividido da página. O h1 mantém aria-label com a frase inteira.
+    const linhas = [...document.querySelectorAll('.hero__titulo [data-split]')];
+    let letras = [];
+    linhas.forEach(l => {
+      if (typeof splitText === 'function') {
+        const s = splitText(l, { chars: true });
+        letras = letras.concat(s.chars);
+      } else { // reserva caso a versão do CDN não tenha splitText
+        l.innerHTML = [...l.textContent].map(c => c === ' ' ? ' ' : `<span style="display:inline-block">${c}</span>`).join('');
+        letras = letras.concat([...l.querySelectorAll('span')]);
+        l.setAttribute('aria-hidden', 'true'); // o splitText já insere uma cópia acessível; aqui o aria-label do h1 cobre
+      }
+    });
+    // ~42 letras: o intervalo se ajusta para a entrada inteira caber em ~700ms (máx. 30ms por letra)
+    const passo = Math.min(30, 420 / Math.max(1, letras.length - 1));
+    animate(letras, {
+      y: ['0.55em', '0em'], opacity: [0, 1], rotate: ['-6deg', '0deg'],
+      duration: 280, delay: stagger(passo), ease: 'outBack'
+    });
+
+    // 2. Selo SVG girando devagar (20s por volta, infinito)
+    animate('.selo__anel', { rotate: '1turn', duration: 20000, ease: 'linear', loop: true });
+
+    // 4. Faixas marquee (imitam affectUI logo-marquee "classic": desacelera no hover)
+    document.querySelectorAll('[data-marquee]').forEach(faixa => {
+      const trilho = faixa.querySelector('.faixa__trilho');
+      const grupo = trilho.querySelector('.faixa__grupo');
+      // duplica o conteúdo até cobrir 2x a largura da tela; cópias ficam ocultas do leitor de tela
+      while (trilho.scrollWidth < innerWidth * 2 + grupo.offsetWidth) {
+        const c = grupo.cloneNode(true); c.setAttribute('aria-hidden', 'true'); trilho.appendChild(c);
+      }
+      const w = grupo.offsetWidth;
+      const rev = faixa.hasAttribute('data-reverso');
+      const anim = animate(trilho, { x: rev ? [-w, 0] : [0, -w], duration: w * 22, ease: 'linear', loop: true });
+      faixa.addEventListener('mouseenter', () => { anim.speed = 0.3; });
+      faixa.addEventListener('mouseleave', () => { anim.speed = 1; });
+    });
+  } catch (err) {
+    console.warn('anime.js não carregou; o mockup fica no estado final estático.', err);
+  }
+}
+</script>
+</body>
+</html>

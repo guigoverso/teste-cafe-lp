@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>teste-cafe: 5 propostas de design</title>
+<style>
+  :root {
+    --bg: #F4F1EC;
+    --card: #FFFFFF;
+    --text: #1E1A17;
+    --muted: #5A514A;
+    --line: #DDD5CA;
+    --accent: #7A3417;
+    --frame-w: 1440px;
+    --frame-h: 2400px;
+    --scale: 0.25;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    padding: 32px 32px 8px;
+    max-width: 1200px;
+  }
+  header h1 { margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0 0 8px; color: var(--muted); }
+  header a { color: var(--accent); }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(5, calc(var(--frame-w) * var(--scale) + 32px));
+    gap: 20px;
+    padding: 24px 32px 48px;
+    overflow-x: auto;
+    align-items: start;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card .num {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .card h2 { margin: 0; font-size: 20px; line-height: 1.2; }
+  .card .tag { font-size: 13px; color: var(--muted); margin: 0; }
+  .card .concept { font-size: 14px; margin: 0; }
+  .preview {
+    width: calc(var(--frame-w) * var(--scale));
+    height: calc(var(--frame-h) * var(--scale));
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #eee;
+    position: relative;
+  }
+  .preview iframe {
+    width: var(--frame-w);
+    height: var(--frame-h);
+    border: 0;
+    transform: scale(var(--scale));
+    transform-origin: 0 0;
+    pointer-events: none;
+  }
+  .open {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .open:hover { filter: brightness(1.1); }
+  .open:focus-visible, header a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .meta { font-size: 12px; color: var(--muted); margin: 0; }
+  @media (max-width: 900px) {
+    :root { --scale: 0.22; }
+    .grid { grid-template-columns: 1fr; justify-items: center; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>teste-cafe: 5 propostas de design</h1>
+  <p>Cafeteria artesanal de cafés especiais em Campinas. Público de 25 a 45 anos. Objetivo: reservas de mesa pelo formulário e pelo WhatsApp.</p>
+  <p>As prévias abaixo estão reduzidas a 25%. Clique em "Abrir em tela cheia" para ver cada opção no tamanho real. Detalhes de paleta, fontes e movimento em <a href="direcoes.md">direcoes.md</a> e no <code>spec.md</code> de cada opção.</p>
+</header>
+
+<main class="grid">
+  <article class="card">
+    <span class="num">Opção 1</span>
+    <h2>Caderno de Torra</h2>
+    <p class="tag">Editorial · Fraunces + Inter · Motion · movimento médio</p>
+    <p class="concept">A página funciona como uma revista de café: títulos serifados grandes, colunas assimétricas e fotos com legenda, contando o que há na xícara como uma boa matéria. Passa cuidado e conhecimento sem pose. O formulário aparece como "a próxima página da história".</p>
+    <div class="preview"><iframe src="opcao-1/index.html" title="Prévia da Opção 1: Caderno de Torra" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="open" href="opcao-1/index.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <p class="meta"><a href="opcao-1/spec.md">spec.md</a></p>
+  </article>
+
+  <article class="card">
+    <span class="num">Opção 2</span>
+    <h2>Balcão Claro</h2>
+    <p class="tag">Minimalista · Manrope · Motion (mínimo) · movimento baixo</p>
+    <p class="concept">Limpo como um balcão de café nórdico: muito branco, um único verde profundo, tipografia sem serifa precisa e nada que distraia da reserva. É a direção mais rápida de ler e de carregar, pensada para quem decide no celular em segundos.</p>
+    <div class="preview"><iframe src="opcao-2/index.html" title="Prévia da Opção 2: Balcão Claro" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="open" href="opcao-2/index.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <p class="meta"><a href="opcao-2/spec.md">spec.md</a></p>
+  </article>
+
+  <article class="card">
+    <span class="num">Opção 3</span>
+    <h2>Noite de Torra</h2>
+    <p class="tag">Premium escuro · Cormorant Garamond + Inter · Motion + vídeo · movimento médio-alto</p>
+    <p class="concept">Um bar de café à meia-luz: fundo quase preto, dourado tostado e fotos em luz baixa, em que o vapor e o brilho do espresso são os protagonistas. A cafeteria se posiciona como programa (encontro, degustação, fim de tarde), não só como parada rápida.</p>
+    <div class="preview"><iframe src="opcao-3/index.html" title="Prévia da Opção 3: Noite de Torra" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="open" href="opcao-3/index.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <p class="meta"><a href="opcao-3/spec.md">spec.md</a></p>
+  </article>
+
+  <article class="card">
+    <span class="num">Opção 4</span>
+    <h2>Moído na Hora</h2>
+    <p class="tag">Bold / brutalista · Archivo Black + Space Grotesk · anime.js · movimento alto</p>
+    <p class="concept">Tipografia gigante, blocos de cor chapada e bordas grossas: a energia de uma cafeteria de bairro cheia no sábado de manhã. É direta e divertida, fala com a ponta mais jovem do público (25 a 35) e foge do "terceira onda" genérico que a concorrência local repete.</p>
+    <div class="preview"><iframe src="opcao-4/index.html" title="Prévia da Opção 4: Moído na Hora" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="open" href="opcao-4/index.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <p class="meta"><a href="opcao-4/spec.md">spec.md</a></p>
+  </article>
+
+  <article class="card">
+    <span class="num">Opção 5</span>
+    <h2>Mesa de Domingo</h2>
+    <p class="tag">Orgânico / acolhedor · Young Serif + Nunito Sans · anime.js · movimento médio</p>
+    <p class="concept">Tons de terra, oliva e linho, formas arredondadas e pequenas ilustrações de traço, como um caderno de receitas sobre a mesa do brunch. É a direção mais calorosa e familiar, boa para grupos, casais e famílias que querem "um lugar para ficar".</p>
+    <div class="preview"><iframe src="opcao-5/index.html" title="Prévia da Opção 5: Mesa de Domingo" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="open" href="opcao-5/index.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <p class="meta"><a href="opcao-5/spec.md">spec.md</a></p>
+  </article>
+</main>
+</body>
+</html>
