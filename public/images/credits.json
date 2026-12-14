@@ -1,0 +1,163 @@
+[
+  {
+    "slot": "hero-1",
+    "files": [
+      "/images/hero-1-480.webp",
+      "/images/hero-1-683.webp",
+      "/images/og-hero-1.jpg"
+    ],
+    "source": "pixabay",
+    "id": "2608864",
+    "author": "Engin_Akyurt",
+    "authorUrl": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+    "pageUrl": "https://pixabay.com/photos/coffee-cup-cappuccino-latte-2608864/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de Engin_Akyurt no Pixabay"
+  },
+  {
+    "slot": "experiencia-1",
+    "files": [
+      "/images/experiencia-1-300.webp",
+      "/images/experiencia-1-600.webp"
+    ],
+    "source": "pixabay",
+    "id": "1077974",
+    "author": "alda2",
+    "authorUrl": "https://pixabay.com/users/alda2-669158/",
+    "pageUrl": "https://pixabay.com/photos/conversation-restaurant-pair-girls-1077974/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de alda2 no Pixabay"
+  },
+  {
+    "slot": "experiencia-2",
+    "files": [
+      "/images/experiencia-2-480.webp",
+      "/images/experiencia-2-853.webp"
+    ],
+    "source": "pixabay",
+    "id": "2562021",
+    "author": "StockSnap",
+    "authorUrl": "https://pixabay.com/users/StockSnap-894430/",
+    "pageUrl": "https://pixabay.com/photos/people-woman-man-date-coffee-2562021/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de StockSnap no Pixabay"
+  },
+  {
+    "slot": "cafe-1",
+    "files": [
+      "/images/cafe-1-400.webp",
+      "/images/cafe-1-766.webp"
+    ],
+    "source": "pixabay",
+    "id": "3767936",
+    "author": "Kaffeetastisch",
+    "authorUrl": "https://pixabay.com/users/Kaffeetastisch-9929515/",
+    "pageUrl": "https://pixabay.com/photos/filter-coffee-hand-filter-coffee-3767936/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de Kaffeetastisch no Pixabay"
+  },
+  {
+    "slot": "cafe-2",
+    "files": [
+      "/images/cafe-2-300.webp",
+      "/images/cafe-2-600.webp"
+    ],
+    "source": "pixabay",
+    "id": "1341259",
+    "author": "51581",
+    "authorUrl": "https://pixabay.com/users/51581-51581/",
+    "pageUrl": "https://pixabay.com/photos/coffee-beans-coffee-beans-roasting-1341259/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de 51581 no Pixabay"
+  },
+  {
+    "slot": "cardapio-1",
+    "files": [
+      "/images/cardapio-1-480.webp",
+      "/images/cardapio-1-682.webp"
+    ],
+    "source": "pixabay",
+    "id": "6562091",
+    "author": "9nails",
+    "authorUrl": "https://pixabay.com/users/9nails-20062995/",
+    "pageUrl": "https://pixabay.com/photos/croissant-bread-pastry-breakfast-6562091/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de 9nails no Pixabay"
+  },
+  {
+    "slot": "cardapio-2",
+    "files": [
+      "/images/cardapio-2-240.webp",
+      "/images/cardapio-2-360.webp"
+    ],
+    "source": "pixabay",
+    "id": "1587090",
+    "author": "katjasv",
+    "authorUrl": "https://pixabay.com/users/katjasv-67498/",
+    "pageUrl": "https://pixabay.com/photos/cakes-plum-cake-streusel-cake-1587090/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de katjasv no Pixabay"
+  },
+  {
+    "slot": "formulario-1",
+    "files": [
+      "/images/formulario-1-400.webp",
+      "/images/formulario-1-760.webp"
+    ],
+    "source": "pixabay",
+    "id": "598316",
+    "author": "SnapwireSnaps",
+    "authorUrl": "https://pixabay.com/users/SnapwireSnaps-692569/",
+    "pageUrl": "https://pixabay.com/photos/coffee-cappuccino-latte-cup-drink-598316/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de SnapwireSnaps no Pixabay"
+  },
+  {
+    "slot": "localizacao-1",
+    "files": [
+      "/images/localizacao-1-320.webp",
+      "/images/localizacao-1-616.webp"
+    ],
+    "source": "pixabay",
+    "id": "6919896",
+    "author": "Bernhard_Schuermann",
+    "authorUrl": "https://pixabay.com/users/Bernhard_Schuermann-20992548/",
+    "pageUrl": "https://pixabay.com/photos/bench-facade-garden-ivy-6919896/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de Bernhard_Schuermann no Pixabay"
+  },
+  {
+    "slot": "cta-final-1",
+    "files": [
+      "/images/cta-final-1-300.webp",
+      "/images/cta-final-1-600.webp"
+    ],
+    "source": "pixabay",
+    "id": "2235370",
+    "author": "coyot",
+    "authorUrl": "https://pixabay.com/users/coyot-2009089/",
+    "pageUrl": "https://pixabay.com/photos/coffee-cup-cup-of-coffee-drink-2235370/",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "attributionRequired": false,
+    "attribution": "Imagem de coyot no Pixabay"
+  }
+]

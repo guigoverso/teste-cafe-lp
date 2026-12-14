@@ -1,27 +1,27 @@
 {
   "hero-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1600,
-    "height": 900,
-    "alt": "Xícara de café especial sobre mesa de madeira, com luz natural da manhã e o salão da cafeteria desfocado ao fundo"
+    "src": "/images/hero-1-683.webp",
+    "srcset": "/images/hero-1-480.webp 480w, /images/hero-1-683.webp 683w",
+    "sizes": "(min-width: 1024px) 500px, (min-width: 768px) 440px, calc(100vw - 40px)",
+    "width": 683,
+    "height": 854,
+    "alt": "Xícara de cappuccino com latte art sobre mesa de madeira; ao fundo, uma mão escreve num caderno"
   },
   "experiencia-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1200,
-    "height": 800,
-    "alt": "Amigos conversando em uma mesa de cafeteria com xícaras de café"
+    "src": "/images/experiencia-1-600.webp",
+    "srcset": "/images/experiencia-1-300.webp 300w, /images/experiencia-1-600.webp 600w",
+    "sizes": "(min-width: 1024px) 220px, 46vw",
+    "width": 600,
+    "height": 600,
+    "alt": "Duas amigas conversam a uma mesa de madeira junto à janela de uma cafeteria, com bebidas e petiscos"
   },
   "experiencia-2": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 800,
-    "height": 1067,
-    "alt": "Casal tomando café em uma mesa perto da janela"
+    "src": "/images/experiencia-2-853.webp",
+    "srcset": "/images/experiencia-2-480.webp 480w, /images/experiencia-2-853.webp 853w",
+    "sizes": "(min-width: 1024px) 470px, (min-width: 600px) 420px, calc(100vw - 40px)",
+    "width": 853,
+    "height": 1137,
+    "alt": "Casal à mesa perto da janela, com prensa francesa e xícaras de café"
   },
   "experiencia-3": {
     "src": "",
@@ -32,19 +32,19 @@
     "alt": "Pessoa trabalhando no notebook com uma xícara de café ao lado"
   },
   "cafe-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1200,
-    "height": 800,
-    "alt": "Barista preparando café coado no método V60"
+    "src": "/images/cafe-1-766.webp",
+    "srcset": "/images/cafe-1-400.webp 400w, /images/cafe-1-766.webp 766w",
+    "sizes": "(min-width: 1024px) 360px, (min-width: 600px) 360px, 82vw",
+    "width": 766,
+    "height": 958,
+    "alt": "Água quente sendo despejada num filtro de mão para preparar café coado"
   },
   "cafe-2": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 800,
-    "height": 800,
+    "src": "/images/cafe-2-600.webp",
+    "srcset": "/images/cafe-2-300.webp 300w, /images/cafe-2-600.webp 600w",
+    "sizes": "(min-width: 1024px) 220px, 48vw",
+    "width": 600,
+    "height": 600,
     "alt": "Grãos de café torrados em close"
   },
   "cafe-3": {
@@ -56,19 +56,19 @@
     "alt": "Espresso sendo extraído na máquina"
   },
   "cardapio-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1200,
-    "height": 800,
-    "alt": "Mesa de brunch vista de cima, com café, croissant e frutas"
+    "src": "/images/cardapio-1-682.webp",
+    "srcset": "/images/cardapio-1-480.webp 480w, /images/cardapio-1-682.webp 682w",
+    "sizes": "(min-width: 1024px) 470px, (min-width: 600px) 420px, calc(100vw - 40px)",
+    "width": 682,
+    "height": 853,
+    "alt": "Café da manhã à mesa, com croissant, framboesas e xícara de café sobre toalha florida"
   },
   "cardapio-2": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 800,
-    "height": 800,
+    "src": "/images/cardapio-2-360.webp",
+    "srcset": "/images/cardapio-2-240.webp 240w, /images/cardapio-2-360.webp 360w",
+    "sizes": "(min-width: 600px) 120px, 88px",
+    "width": 360,
+    "height": 360,
     "alt": "Fatia de bolo ao lado de uma xícara de café"
   },
   "depoimentos-1": {
@@ -80,27 +80,27 @@
     "alt": "Interior aconchegante da cafeteria com clientes desfocados ao fundo"
   },
   "formulario-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 800,
-    "height": 1067,
-    "alt": "Xícara de cappuccino com latte art vista de cima"
+    "src": "/images/formulario-1-760.webp",
+    "srcset": "/images/formulario-1-400.webp 400w, /images/formulario-1-760.webp 760w",
+    "sizes": "(min-width: 1024px) 380px, 45vw",
+    "width": 760,
+    "height": 950,
+    "alt": "Mãos segurando duas xícaras de cappuccino com latte art, vistas de cima sobre mesa de madeira"
   },
   "localizacao-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1200,
-    "height": 800,
-    "alt": "Entrada de cafeteria com plantas, à luz do dia"
+    "src": "/images/localizacao-1-616.webp",
+    "srcset": "/images/localizacao-1-320.webp 320w, /images/localizacao-1-616.webp 616w",
+    "sizes": "(min-width: 1024px) 280px, calc(50vw - 28px)",
+    "width": 616,
+    "height": 822,
+    "alt": "Entrada com banco de madeira e muitas plantas junto à parede"
   },
   "cta-final-1": {
-    "src": "",
-    "srcset": "",
-    "sizes": "100vw",
-    "width": 1600,
-    "height": 900,
-    "alt": "Café sendo servido em uma xícara, com vapor visível sobre fundo escuro"
+    "src": "/images/cta-final-1-600.webp",
+    "srcset": "/images/cta-final-1-300.webp 300w, /images/cta-final-1-600.webp 600w",
+    "sizes": "(min-width: 768px) 300px, 200px",
+    "width": 600,
+    "height": 600,
+    "alt": "Café sendo despejado de uma cafeteira italiana numa caneca, com vapor subindo"
   }
 }
