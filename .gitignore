@@ -1,0 +1,25 @@
+# Dependências e build
+node_modules
+dist
+dist-ssr
+
+# Leads e dados locais (nunca versionar)
+data
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

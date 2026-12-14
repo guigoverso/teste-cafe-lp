@@ -1,0 +1,106 @@
+{
+  "hero-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1600,
+    "height": 900,
+    "alt": "Xícara de café especial sobre mesa de madeira, com luz natural da manhã e o salão da cafeteria desfocado ao fundo"
+  },
+  "experiencia-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1200,
+    "height": 800,
+    "alt": "Amigos conversando em uma mesa de cafeteria com xícaras de café"
+  },
+  "experiencia-2": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 1067,
+    "alt": "Casal tomando café em uma mesa perto da janela"
+  },
+  "experiencia-3": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 1067,
+    "alt": "Pessoa trabalhando no notebook com uma xícara de café ao lado"
+  },
+  "cafe-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1200,
+    "height": 800,
+    "alt": "Barista preparando café coado no método V60"
+  },
+  "cafe-2": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 800,
+    "alt": "Grãos de café torrados em close"
+  },
+  "cafe-3": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 800,
+    "alt": "Espresso sendo extraído na máquina"
+  },
+  "cardapio-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1200,
+    "height": 800,
+    "alt": "Mesa de brunch vista de cima, com café, croissant e frutas"
+  },
+  "cardapio-2": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 800,
+    "alt": "Fatia de bolo ao lado de uma xícara de café"
+  },
+  "depoimentos-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1200,
+    "height": 800,
+    "alt": "Interior aconchegante da cafeteria com clientes desfocados ao fundo"
+  },
+  "formulario-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 800,
+    "height": 1067,
+    "alt": "Xícara de cappuccino com latte art vista de cima"
+  },
+  "localizacao-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1200,
+    "height": 800,
+    "alt": "Entrada de cafeteria com plantas, à luz do dia"
+  },
+  "cta-final-1": {
+    "src": "",
+    "srcset": "",
+    "sizes": "100vw",
+    "width": 1600,
+    "height": 900,
+    "alt": "Café sendo servido em uma xícara, com vapor visível sobre fundo escuro"
+  }
+}
