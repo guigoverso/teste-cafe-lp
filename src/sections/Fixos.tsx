@@ -1,19 +1,20 @@
 import { fixos } from '../content/copy'
 import { CtaLink } from '../components/CtaLink'
+import { StrokeIcon } from '../components/StrokeIcon'
+import s from './Fixos.module.css'
 
-// Botão flutuante de WhatsApp + barra fixa inferior no mobile (estilizados no modo implementação).
+// ≥ 768px: botão flutuante de WhatsApp. < 768px: barra inferior com Reservar + WhatsApp.
 export function Fixos() {
+  const wa = fixos.whatsappFlutuante
   return (
     <>
-      <CtaLink cta={fixos.whatsappFlutuante} className="whatsapp-flutuante" />
-      <nav aria-label={fixos.barraMobileLabel} className="barra-mobile">
-        <ul>
-          {fixos.barraMobile.map((c) => (
-            <li key={c.label}>
-              <CtaLink cta={c} />
-            </li>
-          ))}
-        </ul>
+      <a className={s.float} href={wa.href} target="_blank" rel="noopener noreferrer" aria-label={`${wa.label} (abre em nova aba)`}>
+        <StrokeIcon name="whatsapp" />
+      </a>
+      <nav aria-label={fixos.barraMobileLabel} className={s.bar}>
+        {fixos.barraMobile.map((c, i) => (
+          <CtaLink key={c.label} cta={c} variant={i === 0 ? 'primary' : 'secondary'} />
+        ))}
       </nav>
     </>
   )

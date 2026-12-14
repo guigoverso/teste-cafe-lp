@@ -1,0 +1,47 @@
+.nota {
+  font-weight: 700;
+}
+
+.reviews {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.review {
+  margin: 0;
+  height: 100%;
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.review blockquote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+.review figcaption {
+  color: var(--color-brown);
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+
+.cta {
+  margin-top: var(--space-6);
+  justify-content: center;
+}
+
+@media (max-width: 1023px) {
+  .reviews {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

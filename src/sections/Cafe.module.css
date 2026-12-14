@@ -1,0 +1,100 @@
+.layout {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  counter-reset: passo;
+}
+
+.steps li {
+  position: relative;
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  counter-increment: passo;
+}
+
+/* Número decorativo (a ordem já é dada pelo <ol>). */
+.steps li::after {
+  content: '0' counter(passo);
+  position: absolute;
+  right: 24px;
+  top: 20px;
+  font-family: var(--font-display);
+  color: var(--color-line);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.steps p {
+  color: var(--color-brown);
+}
+
+.note {
+  margin-top: var(--space-5);
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-4) var(--space-5);
+  border: 1.5px dashed var(--color-olive-deco);
+  border-radius: var(--radius-md);
+}
+
+.note :global(.ico) {
+  width: 32px;
+  height: 32px;
+}
+
+.cta {
+  margin-top: var(--space-6);
+}
+
+.photos {
+  position: relative;
+  padding-bottom: var(--space-7);
+}
+
+.arch {
+  aspect-ratio: 4 / 5;
+  width: 82%;
+}
+
+.round {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  border-color: var(--color-linen);
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+
+  .photos {
+    order: -1;
+    max-width: 440px;
+    width: 100%;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 599px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

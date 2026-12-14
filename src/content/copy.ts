@@ -20,23 +20,27 @@ export type Cta = { label: string; href: string; externo?: boolean }
 
 export const marca = {
   nome: '[CONFIRMAR: nome da cafeteria]',
+  tagline: 'Café especial · Campinas',
 }
 
 export const header = {
-  navLabel: 'Navegação principal',
+  navLabel: 'Seções',
   nav: [
-    { label: 'Experiência', href: '#experiencia' },
+    { label: 'O lugar', href: '#experiencia' },
     { label: 'O café', href: '#cafe' },
     { label: 'Cardápio', href: '#cardapio' },
     { label: 'Como reservar', href: '#como-reservar' },
-    { label: 'Perguntas', href: '#faq' },
     { label: 'Onde estamos', href: '#localizacao' },
   ],
   cta: { label: 'Reservar minha mesa', href: links.formulario } as Cta,
 }
 
 export const hero = {
-  headline: 'Café especial, moído na hora. Sua mesa, garantida.',
+  eyebrow: 'Cafeteria artesanal · Campinas',
+  // O h1 é renderizado como headline + " " + headlineDestaque (destaque em <em>).
+  headline: 'Café especial, moído na hora.',
+  headlineDestaque: 'Sua mesa, garantida.',
+  etiqueta: 'Reserve em menos de 1 minuto',
   subheadline:
     'Grãos selecionados, preparo artesanal e um lugar feito para ficar, em [CONFIRMAR: bairro], Campinas. Reserve em menos de um minuto.',
   selosLabel: 'Destaques',
@@ -50,6 +54,7 @@ export const hero = {
 }
 
 export const experiencia = {
+  eyebrow: 'O lugar',
   headline: 'Um lugar para sentar, conversar e ficar mais um pouco',
   subheadline: 'Do café da manhã sem pressa ao encontro com os amigos no fim de semana.',
   ocasioes: [
@@ -75,6 +80,7 @@ export const experiencia = {
 }
 
 export const cafe = {
+  eyebrow: 'O café',
   headline: 'O que tem de especial na sua xícara',
   subheadline: 'Você não precisa entender de café. A gente explica e ajuda a escolher.',
   passos: [
@@ -98,13 +104,15 @@ export const cafe = {
         'Espresso, cappuccino ou filtrados como [CONFIRMAR: métodos disponíveis, ex. V60, Aeropress, Chemex, prensa francesa]. Conte o que você gosta — mais encorpado, mais frutado — e o barista sugere.',
     },
   ],
-  nota: 'Não toma café? [CONFIRMAR: chás, chocolate quente, sucos, opções sem cafeína].',
+  notaTitulo: 'Não toma café?',
+  nota: 'Tem [CONFIRMAR: chás, chocolate quente, sucos, opções sem cafeína].',
   cta: { label: 'Reservar e provar', href: links.formulario } as Cta,
 }
 
 export type ItemCardapio = { nome: string; descricao: string; preco?: string; selos: string[] }
 
 export const cardapio = {
+  eyebrow: 'Cardápio',
   headline: 'Para acompanhar o café',
   subheadline: 'Doces, salgados e opções para quem tem restrição alimentar.',
   // TODO: substituir pelos 4 a 6 itens reais com nome, descrição, preço e selos confirmados.
@@ -120,6 +128,8 @@ export const cardapio = {
 }
 
 export const comoReservar = {
+  eyebrow: 'Como reservar',
+  passoLabel: 'Passo',
   headline: 'Reservar leva menos de um minuto',
   subheadline: 'Escolha o canal que preferir.',
   passos: [
@@ -145,6 +155,7 @@ export const comoReservar = {
 export type Depoimento = { texto: string; autor: string; fonte: string }
 
 export const depoimentos = {
+  eyebrow: 'Avaliações',
   // Briefing: não publicar sem depoimentos reais autorizados. Mude para true só quando
   // os 3 depoimentos, a nota e o link forem confirmados pelo cliente.
   publicar: false,
@@ -160,6 +171,7 @@ export const depoimentos = {
 }
 
 export const faq = {
+  eyebrow: 'Dúvidas',
   headline: 'Perguntas frequentes',
   itens: [
     {
@@ -202,10 +214,12 @@ export const regrasReserva = {
 }
 
 export const formulario = {
+  eyebrow: 'Reserva',
   headline: 'Reserve sua mesa',
   subheadline:
     'Preencha os dados e confirmamos sua reserva pelo WhatsApp ou e-mail. Prefere conversar? Chame no WhatsApp.',
   aviso: 'Este formulário é uma solicitação de reserva: nossa equipe confirma a disponibilidade com você.',
+  asideLabel: 'Informações sobre reservas',
   info: 'Reservas de [CONFIRMAR: dias e horários aceitos]. Grupos acima de [CONFIRMAR] pessoas: fale pelo WhatsApp.',
   campos: {
     nome: 'Nome',
@@ -215,6 +229,7 @@ export const formulario = {
     data: 'Data',
     horario: 'Horário',
     horarioPlaceholder: 'Selecione',
+    horarioDica: 'Horários de exemplo: [CONFIRMAR: funcionamento]',
     pessoas: 'Número de pessoas',
     pessoasPlaceholder: 'Selecione',
     pessoasMais: 'Mais de',
@@ -251,6 +266,7 @@ export const formulario = {
 }
 
 export const localizacao = {
+  eyebrow: 'Visite',
   headline: 'Onde estamos',
   subheadline: '[CONFIRMAR: bairro], Campinas – SP',
   itens: [
@@ -264,6 +280,10 @@ export const localizacao = {
   ],
   // TODO: mapa incorporado exige liberar frame-src na CSP; por ora, só o link "Como chegar".
   ctaMapa: { label: 'Como chegar', href: '[CONFIRMAR: link do Google Maps]', externo: true } as Cta,
+  mapaCartao: {
+    titulo: 'Ver no Google Maps',
+    endereco: '[CONFIRMAR: endereço]',
+  },
   ctaReserva: { label: 'Reservar minha mesa', href: links.formulario } as Cta,
 }
 
@@ -279,7 +299,8 @@ export const rodape = {
   logo: '[CONFIRMAR: logo]',
   endereco: '[CONFIRMAR: endereço resumido]',
   horarios: '[CONFIRMAR: horários resumidos]',
-  contatosLabel: 'Contatos e redes',
+  contatosLabel: 'Contato',
+  infoLabel: 'Informações',
   contatos: [
     { label: 'Instagram [CONFIRMAR: @perfil]', href: '[CONFIRMAR: URL do Instagram]', externo: true },
     { label: 'WhatsApp', href: links.whatsappReserva, externo: true },
@@ -289,12 +310,16 @@ export const rodape = {
   // TODO: [CONFIRMAR] política de privacidade (LGPD) redigida/aprovada pelo cliente.
   politica: { label: 'Política de privacidade', href: '/privacidade' } as Cta,
   copyright: `© ${new Date().getFullYear()} ${marca.nome}. Todos os direitos reservados.`,
-  creditos: 'Créditos das imagens: [CONFIRMAR: gerar a partir de credits.json]',
+  creditosLink: 'Créditos das imagens',
+  creditosResumo: 'Fotos: Pixabay (Pixabay Content License).',
+  creditosTitulo: 'Créditos das imagens',
+  creditosImagem: 'Imagem de',
+  creditosNo: 'no',
 }
 
 export const fixos = {
   whatsappFlutuante: { label: 'Reservar pelo WhatsApp', href: links.whatsappReserva, externo: true } as Cta,
-  barraMobileLabel: 'Ações rápidas de reserva',
+  barraMobileLabel: 'Reserva rápida',
   barraMobile: [
     { label: 'Reservar', href: links.formulario },
     { label: 'WhatsApp', href: links.whatsappReserva, externo: true },

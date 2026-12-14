@@ -1,0 +1,46 @@
+.cta {
+  background: var(--color-coffee);
+  color: var(--color-linen);
+  overflow: hidden;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.round {
+  width: 300px;
+  border-color: var(--color-olive);
+  box-shadow: none;
+  background: var(--color-coffee-700);
+}
+
+.copy {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.copy p {
+  color: var(--color-sand);
+  font-size: var(--fs-lead);
+}
+
+@media (max-width: 767px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    justify-items: center;
+    gap: var(--space-6);
+  }
+
+  .round {
+    width: 200px;
+  }
+
+  .row {
+    justify-content: center;
+  }
+}

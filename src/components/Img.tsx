@@ -9,9 +9,11 @@ export type ImageEntry = {
   alt: string
 }
 
-const catalogo = images as Record<string, ImageEntry>
+// O images.json é gerado pelo Buscador (contrato em design/handoff.md, seção 6).
+// O tipo é aberto (string) para não quebrar o build se slots não usados saírem do arquivo.
+const catalogo = images as unknown as Record<string, ImageEntry | undefined>
 
-export type ImgSlot = keyof typeof images
+export type ImgSlot = string
 
 type Props = {
   slot: ImgSlot
@@ -23,21 +25,22 @@ type Props = {
 
 // Placeholder neutro (data: é permitido pela CSP em img-src) enquanto o Buscador não entrega a foto.
 function placeholder(width: number, height: number): string {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="100%" height="100%" fill="#d9d4cc"/></svg>`
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="100%" height="100%" fill="#e4d9ca"/></svg>`
   return `data:image/svg+xml,${encodeURIComponent(svg)}`
 }
 
 export function Img({ slot, priority = false, className, sizes }: Props) {
   const img = catalogo[slot]
   if (!img) return null
-  const temFoto = img.src.trim() !== ''
+  const temFoto = typeof img.src === 'string' && img.src.trim() !== ''
+  const temSrcset = temFoto && typeof img.srcset === 'string' && img.srcset.trim() !== ''
 
   return (
     <img
       className={className}
       src={temFoto ? img.src : placeholder(img.width, img.height)}
-      srcSet={temFoto && img.srcset ? img.srcset : undefined}
-      sizes={temFoto && img.srcset ? (sizes ?? img.sizes) : undefined}
+      srcSet={temSrcset ? img.srcset : undefined}
+      sizes={temSrcset ? (sizes ?? img.sizes) : undefined}
       width={img.width}
       height={img.height}
       alt={img.alt}

@@ -1,0 +1,125 @@
+.wrap {
+  position: relative;
+}
+
+.steps {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.steps li {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding-inline: var(--space-3);
+}
+
+.badge {
+  width: 96px;
+  height: 96px;
+  background: var(--color-paper);
+  border: 2px solid var(--color-olive);
+}
+
+.badge :global(.ico) {
+  width: 52px;
+  height: 52px;
+}
+
+.txt {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: inherit;
+}
+
+.num {
+  font-family: var(--font-display);
+  color: var(--color-olive);
+  font-size: 1.125rem;
+}
+
+.txt p {
+  max-width: 32ch;
+}
+
+.route {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.route path {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.dots {
+  stroke: var(--color-olive);
+  stroke-width: 3;
+  stroke-dasharray: 0 12;
+}
+
+.route .reveal {
+  stroke: #fff;
+  stroke-width: 14;
+}
+
+.routeH {
+  left: 16%;
+  width: 68%;
+  top: 20px;
+  height: 60px;
+}
+
+.routeV {
+  display: none;
+}
+
+.note {
+  margin: var(--space-7) auto 0;
+  max-width: 720px;
+  text-align: center;
+}
+
+.cta {
+  justify-content: center;
+  margin-top: var(--space-6);
+}
+
+@media (max-width: 767px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+
+  .steps li {
+    grid-template-columns: 96px 1fr;
+    justify-items: start;
+    text-align: left;
+    align-items: center;
+    padding: 0;
+  }
+
+  .txt {
+    gap: 4px;
+  }
+
+  .routeH {
+    display: none;
+  }
+
+  .routeV {
+    display: block;
+    left: 24px;
+    top: 48px;
+    width: 48px;
+    height: calc(100% - 96px);
+  }
+}

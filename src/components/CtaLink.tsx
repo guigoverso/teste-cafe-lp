@@ -1,19 +1,40 @@
 import type { Cta } from '../content/copy'
+import { StrokeIcon } from './StrokeIcon'
 
-type Props = { cta: Cta; className?: string }
+export type BtnVariant = 'primary' | 'secondary' | 'ghost' | 'light'
 
-export function CtaLink({ cta, className }: Props) {
+type Props = {
+  cta: Cta
+  /** Aplica `.btn .btn-<variante>`. Sem variante, é um link comum. */
+  variant?: BtnVariant
+  className?: string
+  /** Ícone de WhatsApp à esquerda (padrão: automático para links wa.me em botões). */
+  whatsappIcon?: boolean
+}
+
+export function CtaLink({ cta, variant, className, whatsappIcon }: Props) {
+  const cls = [variant ? `btn btn-${variant}` : '', className ?? ''].filter(Boolean).join(' ') || undefined
+  const ehWhatsapp = cta.href.startsWith('https://wa.me/')
+  const icone = whatsappIcon ?? (Boolean(variant) && ehWhatsapp)
+
+  const conteudo = (
+    <>
+      {icone && <StrokeIcon name="whatsapp" />}
+      {cta.label}
+    </>
+  )
+
   if (cta.externo) {
     return (
-      <a className={className} href={cta.href} target="_blank" rel="noopener noreferrer">
-        {cta.label}
+      <a className={cls} href={cta.href} target="_blank" rel="noopener noreferrer">
+        {conteudo}
         <span className="visually-hidden"> (abre em nova aba)</span>
       </a>
     )
   }
   return (
-    <a className={className} href={cta.href}>
-      {cta.label}
+    <a className={cls} href={cta.href}>
+      {conteudo}
     </a>
   )
 }

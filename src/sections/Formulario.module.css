@@ -1,0 +1,205 @@
+.layout {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.card {
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  padding: var(--space-7);
+  box-shadow: var(--shadow-sm);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-4);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  min-width: 0;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-weight: 700;
+  font-size: var(--fs-label);
+}
+
+.opt {
+  font-weight: 400;
+  color: var(--color-brown);
+}
+
+.field input:not([type='checkbox']),
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--color-input-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-coffee);
+  font: 400 1rem / 1.4 var(--font-body);
+  transition:
+    border-color var(--dur-fast) var(--ease-base),
+    box-shadow var(--dur-fast) var(--ease-base);
+}
+
+.field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.field input:not([type='checkbox']):hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: var(--color-brown);
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--color-olive);
+  box-shadow: var(--focus-ring);
+}
+
+.hint {
+  font-size: var(--fs-small);
+  color: var(--color-brown);
+}
+
+.err {
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: var(--color-error);
+}
+
+.invalid input:not([type='checkbox']),
+.invalid select,
+.invalid textarea {
+  border-color: var(--color-error);
+  background: var(--color-error-bg);
+}
+
+.check {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.check label {
+  font-weight: 400;
+  font-size: var(--fs-label);
+}
+
+.check input {
+  width: 22px;
+  height: 22px;
+  margin: 2px 0 0;
+  accent-color: var(--color-olive);
+  flex: none;
+}
+
+.resumo {
+  margin-bottom: var(--space-5);
+  font-weight: 700;
+  color: var(--color-error);
+}
+
+.actions {
+  align-items: center;
+  margin-top: var(--space-6);
+}
+
+.aviso {
+  margin-top: var(--space-3);
+  font-size: var(--fs-small);
+  color: var(--color-brown);
+}
+
+.status:focus {
+  outline: none;
+}
+
+.msg {
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+
+.ok {
+  background: var(--color-sage);
+}
+
+.fail {
+  background: var(--color-paper);
+  border: 1.5px solid var(--color-error);
+}
+
+.aside {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.arch {
+  aspect-ratio: 4 / 5;
+  max-width: 380px;
+  width: 100%;
+}
+
+.info {
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.info :global(.ico) {
+  width: 36px;
+  height: 36px;
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aside {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .card {
+    padding: var(--space-5);
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aside {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Oculta no mobile; como é loading="lazy", não chega a baixar. */
+  .arch {
+    display: none;
+  }
+}
