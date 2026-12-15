@@ -286,6 +286,11 @@ textarea:focus-visible {
   overflow: visible;
 }
 
+/* Dentro de botões, o ícone herda a cor do texto do botão (ex.: branco no .btn-secondary). */
+.btn .ico {
+  color: inherit;
+}
+
 .ico path {
   fill: none;
   stroke: currentColor;
