@@ -44,7 +44,10 @@
 
   .bar {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Colunas iguais pelo número de botões visíveis: se o WhatsApp estiver
+       oculto (número pendente), o Reservar ocupa a barra inteira. */
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     gap: 8px;
     position: fixed;
     left: 0;
