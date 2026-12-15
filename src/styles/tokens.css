@@ -1,3 +1,25 @@
+/* Fallbacks com métricas ajustadas às fontes da marca: enquanto as woff2 carregam
+   (font-display: swap), o texto já ocupa praticamente o mesmo espaço e a troca não
+   desloca o layout (CLS). Valores calculados a partir de hhea/hmtx das fontes
+   (amostra de texto em pt-BR). */
+@font-face {
+  font-family: "Young Serif Fallback";
+  src: local("Georgia");
+  size-adjust: 115.01%;
+  ascent-override: 90.95%;
+  descent-override: 31.82%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Nunito Sans Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Helvetica");
+  size-adjust: 95.76%;
+  ascent-override: 105.58%;
+  descent-override: 36.86%;
+  line-gap-override: 0%;
+}
+
 /* Tokens da Opção 5, "Mesa de Domingo" (design/handoff.md, seção 1). */
 :root {
   /* Cores */
@@ -18,8 +40,8 @@
   --color-white: #FFFFFF;
 
   /* Fontes */
-  --font-display: "Young Serif", Georgia, serif;
-  --font-body: "Nunito Sans Variable", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Young Serif", "Young Serif Fallback", Georgia, serif;
+  --font-body: "Nunito Sans Variable", "Nunito Sans", "Nunito Sans Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* Escala tipográfica */
   --fs-h1: clamp(2.25rem, 1.6rem + 3.2vw, 4rem);       /* 36 → 64px */
