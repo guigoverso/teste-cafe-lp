@@ -1,0 +1,1697 @@
+{
+  "viewports": {
+    "375-no-preference": {
+      "layout": {
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "clientWidth": 375,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.1303743525130028,
+        "shifts": [
+          {
+            "value": 0.1303743525130028,
+            "t": 234,
+            "nodes": [
+              "ul._seals_bfofw_24",
+              "div.btn-row.btn-row--stack",
+              "p.lead",
+              "#text",
+              "#text"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.1303743525130028,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 21,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": false
+          },
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": true
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    },
+    "375-reduce": {
+      "layout": {
+        "scrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "clientWidth": 375,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.1303743525130028,
+        "shifts": [
+          {
+            "value": 0.1303743525130028,
+            "t": 221,
+            "nodes": [
+              "ul._seals_bfofw_24",
+              "div.btn-row.btn-row--stack",
+              "p.lead",
+              "#text",
+              "#text"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.1303743525130028,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 0,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": false
+          },
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": true
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    },
+    "768-no-preference": {
+      "layout": {
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "clientWidth": 768,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.07408914109691978,
+        "shifts": [
+          {
+            "value": 0.07408914109691978,
+            "t": 196,
+            "nodes": [
+              "#text",
+              "#text"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.07408914109691978,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 21,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": true
+          },
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": false
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    },
+    "768-reduce": {
+      "layout": {
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "clientWidth": 768,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.07408914109691978,
+        "shifts": [
+          {
+            "value": 0.07408914109691978,
+            "t": 185,
+            "nodes": [
+              "#text",
+              "#text"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.07408914109691978,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 0,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": true
+          },
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": false
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    },
+    "1440-no-preference": {
+      "layout": {
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "clientWidth": 1440,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.11934800045814042,
+        "shifts": [
+          {
+            "value": 0.11934800045814042,
+            "t": 217,
+            "nodes": [
+              "div._visual_bfofw_51",
+              "div._copy_bfofw_13",
+              "div._badge_bfofw_75",
+              "svg",
+              "p._note_bfofw_61"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.11934800045814042,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 21,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": true
+          },
+          {
+            "dash": "0px, 1010px",
+            "off": "0px",
+            "visivel": false
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    },
+    "1440-reduce": {
+      "layout": {
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "clientWidth": 1440,
+        "foraDaTela": [],
+        "textoCortado": []
+      },
+      "cls": {
+        "total": 0.11934500971036682,
+        "shifts": [
+          {
+            "value": 0.11934500971036682,
+            "t": 193,
+            "nodes": [
+              "div._visual_bfofw_51",
+              "div._copy_bfofw_13",
+              "div._badge_bfofw_75",
+              "svg",
+              "p._note_bfofw_61"
+            ]
+          }
+        ]
+      },
+      "clsAntesRolagem": 0.11934500971036682,
+      "motion": {
+        "totalSvgDraw": 21,
+        "comMarcasAnime": 0,
+        "incompletosAposRolagem": 0,
+        "masks": [
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": true
+          },
+          {
+            "dash": "none",
+            "off": "0px",
+            "visivel": false
+          }
+        ]
+      },
+      "log": {
+        "console": [],
+        "pageErrors": [],
+        "failed": [],
+        "badStatus": [],
+        "csp": []
+      }
+    }
+  },
+  "vapor": {
+    "no-preference": {
+      "distintos": 5,
+      "exemplo": "none|1;opacity: 0.4537; transform: translate(1.6808px, -5.0423px);;opacity: 0.7589; transform: translate(0.742px, -2.2259px);;opacity: 0.9855; transform: translate(0.0447px, -0.134px);"
+    },
+    "reduce": {
+      "distintos": 1,
+      "exemplo": "none|1;none|1;none|1;none|1"
+    }
+  },
+  "comparacao": [
+    {
+      "size": "375",
+      "lpAltura": 14273,
+      "mockupAltura": 15820
+    },
+    {
+      "size": "768",
+      "lpAltura": 12556,
+      "mockupAltura": 13698
+    },
+    {
+      "size": "1440",
+      "lpAltura": 9729,
+      "mockupAltura": 10528
+    }
+  ],
+  "tokens": {
+    "lp": {
+      "body": {
+        "font": "\"Nunito Sans Variable\"",
+        "size": "16px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgb(239, 230, 218)",
+        "lh": "25.6px"
+      },
+      "h1": {
+        "font": "\"Young Serif\"",
+        "size": "64px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "71.68px"
+      },
+      "h2": {
+        "font": "\"Young Serif\"",
+        "size": "44px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "49.28px"
+      },
+      "eyebrow": {
+        "font": "\"Nunito Sans Variable\"",
+        "size": "14px",
+        "weight": "700",
+        "color": "rgb(74, 90, 60)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "22.4px"
+      },
+      "btnPrimary": {
+        "font": "\"Nunito Sans Variable\"",
+        "size": "16px",
+        "weight": "700",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(61, 43, 34)",
+        "lh": "19.2px"
+      },
+      "header": {
+        "font": "\"Nunito Sans Variable\"",
+        "size": "16px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(239, 230, 218, 0.92)",
+        "lh": "25.6px"
+      },
+      "lead": {
+        "font": "\"Nunito Sans Variable\"",
+        "size": "20px",
+        "weight": "400",
+        "color": "rgb(122, 90, 68)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "32px"
+      },
+      "vars": {
+        "--color-linen": "#efe6da",
+        "--color-paper": "#f8f3ec",
+        "--color-coffee": "#3d2b22",
+        "--color-olive": "#4a5a3c",
+        "--color-brown": "#7a5a44",
+        "--color-sage": "#dce3d1"
+      },
+      "fontsCarregadas": [
+        "Young Serif 400",
+        "Nunito Sans Variable 200 1000"
+      ],
+      "fontReqs": []
+    },
+    "mockup": {
+      "body": {
+        "font": "\"Nunito Sans\"",
+        "size": "16px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgb(239, 230, 218)",
+        "lh": "25.6px"
+      },
+      "h1": {
+        "font": "\"Young Serif\"",
+        "size": "64px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "71.68px"
+      },
+      "h2": {
+        "font": "\"Young Serif\"",
+        "size": "44px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "49.28px"
+      },
+      "eyebrow": {
+        "font": "\"Nunito Sans\"",
+        "size": "14px",
+        "weight": "700",
+        "color": "rgb(74, 90, 60)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "22.4px"
+      },
+      "btnPrimary": {
+        "font": "\"Nunito Sans\"",
+        "size": "16px",
+        "weight": "700",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(61, 43, 34)",
+        "lh": "19.2px"
+      },
+      "header": {
+        "font": "\"Nunito Sans\"",
+        "size": "16px",
+        "weight": "400",
+        "color": "rgb(61, 43, 34)",
+        "bg": "rgba(239, 230, 218, 0.92)",
+        "lh": "25.6px"
+      },
+      "lead": {
+        "font": "\"Nunito Sans\"",
+        "size": "20px",
+        "weight": "400",
+        "color": "rgb(122, 90, 68)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "lh": "32px"
+      },
+      "vars": {
+        "--color-linen": "",
+        "--color-paper": "",
+        "--color-coffee": "",
+        "--color-olive": "",
+        "--color-brown": "",
+        "--color-sage": ""
+      },
+      "fontsCarregadas": [
+        "Nunito Sans 400",
+        "Nunito Sans 600",
+        "Nunito Sans 700",
+        "Young Serif 400"
+      ],
+      "fontReqs": [
+        "https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Young+Serif&display=swap",
+        "https://fonts.gstatic.com/s/nunitosans/v19/pe0AMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfUVwoNnq4CLz0_kJ3xzA.woff2",
+        "https://fonts.gstatic.com/s/youngserif/v2/3qTpojO2nS2VtkB3KtkQZ1t93kY.woff2",
+        "https://cdn.jsdelivr.net/npm/animejs/+esm"
+      ]
+    }
+  },
+  "links": {
+    "total": 62,
+    "quebrados": [
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "hero",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Ver cardápio completo (abre em nova aba)",
+        "href": "[CONFIRMAR: URL do cardápio]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20URL%20do%20card%C3%A1pio]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "cardapio",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "como-reservar",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Ainda tem dúvida? Fale no WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "faq",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Política de privacidade (abre em nova aba)",
+        "href": "/privacidade",
+        "abs": "http://localhost:3000/privacidade",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "formulario",
+        "ok": false,
+        "motivo": "HTTP 404"
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "formulario",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Como chegar (abre em nova aba)",
+        "href": "[CONFIRMAR: link do Google Maps]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20link%20do%20Google%20Maps]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "localizacao",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Ver no Google Maps[CONFIRMAR: endereço] (abre em nova aba)",
+        "href": "[CONFIRMAR: link do Google Maps]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20link%20do%20Google%20Maps]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "localizacao",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Chamar no WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "cta-final",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Instagram [CONFIRMAR: @perfil] (abre em nova aba)",
+        "href": "[CONFIRMAR: URL do Instagram]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20URL%20do%20Instagram]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "E-mail [CONFIRMAR]",
+        "href": "mailto:[CONFIRMAR: e-mail]",
+        "abs": "mailto:[CONFIRMAR: e-mail]",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Política de privacidade",
+        "href": "/privacidade",
+        "abs": "http://localhost:3000/privacidade",
+        "target": "",
+        "rel": "",
+        "section": "rodape",
+        "ok": false,
+        "motivo": "HTTP 404"
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      }
+    ],
+    "todos": [
+      {
+        "text": "Pular para o conteúdo",
+        "href": "#conteudo",
+        "abs": "http://localhost:3000/#conteudo",
+        "target": "",
+        "rel": "",
+        "section": "",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "[CONFIRMAR: nome da cafeteria]Café especial · Campinas",
+        "href": "#hero",
+        "abs": "http://localhost:3000/#hero",
+        "target": "",
+        "rel": "",
+        "section": "header",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "O lugar",
+        "href": "#experiencia",
+        "abs": "http://localhost:3000/#experiencia",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "O café",
+        "href": "#cafe",
+        "abs": "http://localhost:3000/#cafe",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Cardápio",
+        "href": "#cardapio",
+        "abs": "http://localhost:3000/#cardapio",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Como reservar",
+        "href": "#como-reservar",
+        "abs": "http://localhost:3000/#como-reservar",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Onde estamos",
+        "href": "#localizacao",
+        "abs": "http://localhost:3000/#localizacao",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar minha mesa",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "header",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar minha mesa",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "hero",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "hero",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Escolher data e horário",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "experiencia",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar e provar",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "cafe",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Ver cardápio completo (abre em nova aba)",
+        "href": "[CONFIRMAR: URL do cardápio]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20URL%20do%20card%C3%A1pio]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "cardapio",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Reservar minha mesa",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "cardapio",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Preencher formulário",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "como-reservar",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "como-reservar",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Ainda tem dúvida? Fale no WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "faq",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Política de privacidade (abre em nova aba)",
+        "href": "/privacidade",
+        "abs": "http://localhost:3000/privacidade",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "formulario",
+        "ok": false,
+        "motivo": "HTTP 404"
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "formulario",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Como chegar (abre em nova aba)",
+        "href": "[CONFIRMAR: link do Google Maps]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20link%20do%20Google%20Maps]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "localizacao",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Reservar minha mesa",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "localizacao",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Ver no Google Maps[CONFIRMAR: endereço] (abre em nova aba)",
+        "href": "[CONFIRMAR: link do Google Maps]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20link%20do%20Google%20Maps]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "localizacao",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Reservar minha mesa",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "cta-final",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Chamar no WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "cta-final",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Instagram [CONFIRMAR: @perfil] (abre em nova aba)",
+        "href": "[CONFIRMAR: URL do Instagram]",
+        "abs": "http://localhost:3000/[CONFIRMAR:%20URL%20do%20Instagram]",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "E-mail [CONFIRMAR]",
+        "href": "mailto:[CONFIRMAR: e-mail]",
+        "abs": "mailto:[CONFIRMAR: e-mail]",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Política de privacidade",
+        "href": "/privacidade",
+        "abs": "http://localhost:3000/privacidade",
+        "target": "",
+        "rel": "",
+        "section": "rodape",
+        "ok": false,
+        "motivo": "HTTP 404"
+      },
+      {
+        "text": "Créditos das imagens",
+        "href": "#creditos",
+        "abs": "http://localhost:3000/#creditos",
+        "target": "",
+        "rel": "",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Engin_Akyurt (abre em nova aba)",
+        "href": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "abs": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/coffee-cup-cappuccino-latte-2608864/",
+        "abs": "https://pixabay.com/photos/coffee-cup-cappuccino-latte-2608864/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "alda2 (abre em nova aba)",
+        "href": "https://pixabay.com/users/alda2-669158/",
+        "abs": "https://pixabay.com/users/alda2-669158/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/conversation-restaurant-pair-girls-1077974/",
+        "abs": "https://pixabay.com/photos/conversation-restaurant-pair-girls-1077974/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "StockSnap (abre em nova aba)",
+        "href": "https://pixabay.com/users/StockSnap-894430/",
+        "abs": "https://pixabay.com/users/StockSnap-894430/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/people-woman-man-date-coffee-2562021/",
+        "abs": "https://pixabay.com/photos/people-woman-man-date-coffee-2562021/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Kaffeetastisch (abre em nova aba)",
+        "href": "https://pixabay.com/users/Kaffeetastisch-9929515/",
+        "abs": "https://pixabay.com/users/Kaffeetastisch-9929515/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/filter-coffee-hand-filter-coffee-3767936/",
+        "abs": "https://pixabay.com/photos/filter-coffee-hand-filter-coffee-3767936/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "51581 (abre em nova aba)",
+        "href": "https://pixabay.com/users/51581-51581/",
+        "abs": "https://pixabay.com/users/51581-51581/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/coffee-beans-coffee-beans-roasting-1341259/",
+        "abs": "https://pixabay.com/photos/coffee-beans-coffee-beans-roasting-1341259/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "9nails (abre em nova aba)",
+        "href": "https://pixabay.com/users/9nails-20062995/",
+        "abs": "https://pixabay.com/users/9nails-20062995/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/croissant-bread-pastry-breakfast-6562091/",
+        "abs": "https://pixabay.com/photos/croissant-bread-pastry-breakfast-6562091/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "katjasv (abre em nova aba)",
+        "href": "https://pixabay.com/users/katjasv-67498/",
+        "abs": "https://pixabay.com/users/katjasv-67498/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/cakes-plum-cake-streusel-cake-1587090/",
+        "abs": "https://pixabay.com/photos/cakes-plum-cake-streusel-cake-1587090/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "SnapwireSnaps (abre em nova aba)",
+        "href": "https://pixabay.com/users/SnapwireSnaps-692569/",
+        "abs": "https://pixabay.com/users/SnapwireSnaps-692569/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/coffee-cappuccino-latte-cup-drink-598316/",
+        "abs": "https://pixabay.com/photos/coffee-cappuccino-latte-cup-drink-598316/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Bernhard_Schuermann (abre em nova aba)",
+        "href": "https://pixabay.com/users/Bernhard_Schuermann-20992548/",
+        "abs": "https://pixabay.com/users/Bernhard_Schuermann-20992548/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/bench-facade-garden-ivy-6919896/",
+        "abs": "https://pixabay.com/photos/bench-facade-garden-ivy-6919896/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "coyot (abre em nova aba)",
+        "href": "https://pixabay.com/users/coyot-2009089/",
+        "abs": "https://pixabay.com/users/coyot-2009089/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay (abre em nova aba)",
+        "href": "https://pixabay.com/photos/coffee-cup-cup-of-coffee-drink-2235370/",
+        "abs": "https://pixabay.com/photos/coffee-cup-cup-of-coffee-drink-2235370/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Pixabay Content License (abre em nova aba)",
+        "href": "https://pixabay.com/service/license-summary/",
+        "abs": "https://pixabay.com/service/license-summary/",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "rodape",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "Reservar pelo WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      },
+      {
+        "text": "Reservar",
+        "href": "#formulario",
+        "abs": "http://localhost:3000/#formulario",
+        "target": "",
+        "rel": "",
+        "section": "nav",
+        "ok": true,
+        "motivo": ""
+      },
+      {
+        "text": "WhatsApp (abre em nova aba)",
+        "href": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "abs": "https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "section": "nav",
+        "ok": false,
+        "motivo": "placeholder [CONFIRMAR] no href"
+      }
+    ],
+    "cliques": [
+      {
+        "i": 0,
+        "href": "#formulario",
+        "texto": "Reservar minha mesa",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 1,
+        "href": "#formulario",
+        "texto": "Reservar minha mesa",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 2,
+        "href": "#formulario",
+        "texto": "Escolher data e horário",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 3,
+        "href": "#formulario",
+        "texto": "Reservar e provar",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 4,
+        "href": "#formulario",
+        "texto": "Reservar minha mesa",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 5,
+        "href": "#formulario",
+        "texto": "Preencher formulário",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 6,
+        "href": "#formulario",
+        "texto": "Reservar minha mesa",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      },
+      {
+        "i": 7,
+        "href": "#formulario",
+        "texto": "Reservar minha mesa",
+        "urlHash": "#formulario",
+        "destinoVisivel": true
+      }
+    ],
+    "rota404": 404
+  },
+  "form": {
+    "vazio": {
+      "invalidos": [
+        "nome",
+        "whatsapp",
+        "data",
+        "horario",
+        "pessoas",
+        "consentimento"
+      ],
+      "mensagens": [
+        "Informe seu nome (2 a 80 letras).",
+        "Informe um WhatsApp com DDD (10 ou 11 dígitos).",
+        "Escolha uma data a partir de hoje, até 60 dias à frente.",
+        "Escolha um horário.",
+        "Escolha o número de pessoas.",
+        "É preciso concordar para enviarmos a confirmação."
+      ],
+      "resumo": "Confira os campos destacados.",
+      "focado": "nome",
+      "describedbyOk": true
+    },
+    "invalidosParciais": [
+      "nome",
+      "whatsapp",
+      "email",
+      "data",
+      "horario",
+      "pessoas",
+      "consentimento"
+    ],
+    "mascara": "(12) 3",
+    "grupoGrande": true,
+    "erroEnvio": "Não conseguimos enviar seu pedido agora. Tente de novo em instantes ou reserve pelo WhatsApp.\n\nReservar pelo WhatsApp\n(abre em nova aba)",
+    "erroEnvioTemWhats": 1,
+    "enviando": {
+      "texto": "Enviando...",
+      "disabled": true,
+      "ariaBusy": "true"
+    }
+  },
+  "formLog": {
+    "console": [
+      "[error] Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "pageErrors": [],
+    "failed": [],
+    "badStatus": [
+      "500 http://localhost:3000/api/lead"
+    ],
+    "csp": []
+  },
+  "jornada": {
+    "passos": [
+      {
+        "passo": "visualizar",
+        "ok": true
+      },
+      {
+        "passo": "clicar CTA do hero",
+        "ok": true,
+        "hash": "#formulario"
+      },
+      {
+        "passo": "preencher",
+        "ok": true
+      },
+      {
+        "passo": "enviar",
+        "ok": true,
+        "http": 201,
+        "mensagem": "Pedido de reserva recebido! Vamos confirmar pelo WhatsApp em até [CONFIRMAR: prazo]. Se preferir, fale com a gente agora pelo WhatsApp.\n\nReservar pelo WhatsApp\n"
+      },
+      {
+        "passo": "foco na mensagem",
+        "ok": true
+      }
+    ],
+    "log": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badStatus": [],
+      "csp": []
+    },
+    "csp": []
+  },
+  "a11y": {
+    "imgs": [
+      {
+        "src": "http://localhost:3000/images/hero-1-683.webp",
+        "alt": "Xícara de cappuccino com latte art sobre mesa de madeira; ao fundo, uma mão escreve num caderno",
+        "w": "683",
+        "h": "854",
+        "loading": "eager",
+        "fetchpriority": "high"
+      },
+      {
+        "src": "http://localhost:3000/images/experiencia-2-480.webp",
+        "alt": "Casal à mesa perto da janela, com prensa francesa e xícaras de café",
+        "w": "853",
+        "h": "1137",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/experiencia-1-300.webp",
+        "alt": "Duas amigas conversam a uma mesa de madeira junto à janela de uma cafeteria, com bebidas e petiscos",
+        "w": "600",
+        "h": "600",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/cafe-1-400.webp",
+        "alt": "Água quente sendo despejada num filtro de mão para preparar café coado",
+        "w": "766",
+        "h": "958",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/cafe-2-300.webp",
+        "alt": "Grãos de café torrados em close",
+        "w": "600",
+        "h": "600",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/cardapio-1-480.webp",
+        "alt": "Café da manhã à mesa, com croissant, framboesas e xícara de café sobre toalha florida",
+        "w": "682",
+        "h": "853",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/cardapio-2-240.webp",
+        "alt": "Fatia de bolo ao lado de uma xícara de café",
+        "w": "360",
+        "h": "360",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/formulario-1-400.webp",
+        "alt": "Mãos segurando duas xícaras de cappuccino com latte art, vistas de cima sobre mesa de madeira",
+        "w": "760",
+        "h": "950",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/localizacao-1-320.webp",
+        "alt": "Entrada com banco de madeira e muitas plantas junto à parede",
+        "w": "616",
+        "h": "822",
+        "loading": "lazy",
+        "fetchpriority": null
+      },
+      {
+        "src": "http://localhost:3000/images/cta-final-1-300.webp",
+        "alt": "Café sendo despejado de uma cafeteira italiana numa caneca, com vapor subindo",
+        "w": "600",
+        "h": "600",
+        "loading": "lazy",
+        "fetchpriority": null
+      }
+    ],
+    "imgsSemAlt": [],
+    "botoes": [
+      {
+        "tag": "a",
+        "nome": "Reservar minha mesa"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar minha mesa"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar pelo WhatsApp (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Escolher data e horário"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar e provar"
+      },
+      {
+        "tag": "a",
+        "nome": "Ver cardápio completo (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar minha mesa"
+      },
+      {
+        "tag": "a",
+        "nome": "Preencher formulário"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar pelo WhatsApp (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Ainda tem dúvida? Fale no WhatsApp (abre em nova aba)"
+      },
+      {
+        "tag": "button",
+        "nome": "Solicitar reserva"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar pelo WhatsApp (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Como chegar (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar minha mesa"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar minha mesa"
+      },
+      {
+        "tag": "a",
+        "nome": "Chamar no WhatsApp (abre em nova aba)"
+      },
+      {
+        "tag": "a",
+        "nome": "Reservar"
+      },
+      {
+        "tag": "a",
+        "nome": "WhatsApp (abre em nova aba)"
+      }
+    ],
+    "botoesSemNome": [],
+    "svgsSemHidden": 0,
+    "seo": {
+      "title": "Café especial em Campinas | Reserve sua mesa",
+      "titleLen": 44,
+      "description": "Cafeteria artesanal em Campinas com grãos especiais moídos na hora. Reserve sua mesa pelo formulário ou WhatsApp em menos de um minuto.",
+      "descLen": 135,
+      "lang": "pt-BR",
+      "canonical": null,
+      "ogTitle": "Café especial em Campinas | Reserve sua mesa",
+      "ogImage": null,
+      "ogUrl": null,
+      "robots": null,
+      "h1Count": 1,
+      "jsonLd": 0
+    },
+    "headings": [
+      "H1 Café especial, moído na hora. Sua mesa, garantida.",
+      "H2 Um lugar para sentar, conversar e ficar mais um pouco",
+      "H3 Café da manhã e brunch",
+      "H3 Encontros a dois",
+      "H3 Amigos e família",
+      "H3 Trabalho e reuniões",
+      "H2 O que tem de especial na sua xícara",
+      "H3 Grãos selecionados",
+      "H3 Torra fresca",
+      "H3 Moído na hora",
+      "H3 Do seu jeito",
+      "H2 Para acompanhar o café",
+      "H3 [CONFIRMAR: item 1]",
+      "H3 [CONFIRMAR: item 2]",
+      "H3 [CONFIRMAR: item 3]",
+      "H3 [CONFIRMAR: item 4]",
+      "H2 Reservar leva menos de um minuto",
+      "H2 Perguntas frequentes",
+      "H3 Preciso reservar ou posso chegar sem reserva?",
+      "H3 Para quantas pessoas posso reservar?",
+      "H3 Quanto tempo a mesa fica reservada se eu atrasar?",
+      "H3 Como cancelo ou altero minha reserva?",
+      "H3 Tem opções sem glúten, sem lactose ou veganas?",
+      "H3 Não tomo café. Tem outras opções?",
+      "H3 Tem estacionamento?",
+      "H3 Aceita pets?",
+      "H3 Tem Wi-Fi e tomadas para trabalhar?",
+      "H3 Vocês vendem café em grãos para levar?",
+      "H2 Reserve sua mesa",
+      "H2 Onde estamos",
+      "H2 O café está passando. Sua mesa está esperando.",
+      "H3 [CONFIRMAR: nome da cafeteria]",
+      "H3 Contato",
+      "H3 Informações"
+    ],
+    "landmarks": {
+      "header": 1,
+      "main": 1,
+      "footer": 1,
+      "nav": [
+        "Seções",
+        null,
+        "Reserva rápida"
+      ]
+    },
+    "confirmarVisiveis": 46,
+    "saltosHeading": []
+  },
+  "axe": {
+    "violations": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "help": "All page content should be contained by landmarks",
+        "nodes": 1,
+        "exemplos": [
+          "._float_1i1e3_1 :: Fix any of the following:   Some page content is not contained by landmarks"
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ],
+    "passes": 48
+  },
+  "axeMobile": {
+    "violations": []
+  },
+  "ariaForm": "- text: Nome\n- textbox \"Nome\" [required]\n- text: WhatsApp\n- textbox \"WhatsApp\" [required]\n- paragraph: \"Com DDD. Ex.: (19) 91234-5678\"\n- text: E-mail (opcional)\n- textbox \"E-mail (opcional)\"\n- text: Data\n- textbox \"Data\" [required]\n- text: Horário\n- combobox \"Horário\" [required]:\n  - option \"Selecione\" [selected]\n  - option \"08:00\"\n  - option \"08:30\"\n  - option \"09:00\"\n  - option \"09:30\"\n  - option \"10:00\"\n  - option \"10:30\"\n  - option \"11:00\"\n  - option \"11:30\"\n  - option \"12:00\"\n  - option \"12:30\"\n  - option \"13:00\"\n  - option \"13:30\"\n  - option \"14:00\"\n  - option \"14:30\"\n  - option \"15:00\"\n  - option \"15:30\"\n  - option \"16:00\"\n  - option \"16:30\"\n  - option \"17:00\"\n  - option \"17:30\"\n  - option \"18:00\"\n- paragraph: \"Horários de exemplo: [CONFIRMAR: funcionamento]\"\n- text: Número de pessoas\n- combobox \"Número de pessoas\" [required]:\n  - option \"Selecione\" [selected]\n  - option \"1\"\n  - option \"2\"\n  - option \"3\"\n  - option \"4\"\n  - option \"5\"\n  - option \"6\"\n  - option \"7\"\n  - option \"8\"\n  - option \"Mais de 8\"\n- text: Ocasião (opcional)\n- combobox \"Ocasião (opcional)\":\n  - option \"Selecione\" [selected]\n  - option \"Café/brunch\"\n  - option \"Encontro\"\n  - option \"Aniversário\"\n  - option \"Trabalho/reunião\"\n  - option \"Outro\"\n- text: Observações (opcional)\n- textbox \"Observações (opcional)\"\n- paragraph: \"Ex.: restrição alimentar, cadeira para bebê, preferência por área externa. Até 500 caracteres.\"\n- checkbox \"Concordo com o uso dos meus dados para confirmar a reserva, conforme a Política de privacidade (abre em nova aba) .\" [required]\n- text: Concordo com o uso dos meus dados para confirmar a reserva, conforme a\n- link \"Política de privacidade (abre em nova aba)\":\n  - /url: /privacidade\n- text: .\n- button \"Solicitar reserva\"\n- link \"Reservar pelo WhatsApp (abre em nova aba)\":\n  - /url: https://wa.me/55%5BCONFIRMAR%3A%20DDD%2Bn%C3%BAmero%5D?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa.\n- paragraph: \"Este formulário é uma solicitação de reserva: nossa equipe confirma a disponibilidade com você.\"",
+  "ariaStats": {
+    "linhas": 302,
+    "textboxes": 5,
+    "comboboxes": 3,
+    "checkboxes": 1,
+    "buttons": 1,
+    "links": 27,
+    "headings": 29
+  },
+  "foco": [
+    {
+      "el": "a Pular para o conteúdo",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a [CONFIRMAR: nome da cafeteria]",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a O lugar",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a O café",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a Cardápio",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a Como reservar",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a Onde estamos",
+      "outline": "none 3px",
+      "shadow": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px "
+    },
+    {
+      "el": "a Reservar minha mesa",
+      "outline": "none 3px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0"
+    }
+  ]
+}

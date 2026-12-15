@@ -29,6 +29,16 @@ function placeholder(width: number, height: number): string {
   return `data:image/svg+xml,${encodeURIComponent(svg)}`
 }
 
+// Os caminhos do images.json são absolutos ("/images/..."). Com base diferente de "/"
+// (ex.: GitHub Pages em /teste-cafe-lp/), prefixa cada URL com import.meta.env.BASE_URL.
+const BASE = import.meta.env.BASE_URL
+const comBase = (url: string) => (url.startsWith('/') && BASE !== '/' ? BASE + url.slice(1) : url)
+const srcsetComBase = (srcset: string) =>
+  srcset
+    .split(',')
+    .map((parte) => parte.trim().replace(/^\S+/, (u) => comBase(u)))
+    .join(', ')
+
 export function Img({ slot, priority = false, className, sizes }: Props) {
   const img = catalogo[slot]
   if (!img) return null
@@ -38,8 +48,8 @@ export function Img({ slot, priority = false, className, sizes }: Props) {
   return (
     <img
       className={className}
-      src={temFoto ? img.src : placeholder(img.width, img.height)}
-      srcSet={temSrcset ? img.srcset : undefined}
+      src={temFoto ? comBase(img.src) : placeholder(img.width, img.height)}
+      srcSet={temSrcset ? srcsetComBase(img.srcset!) : undefined}
       sizes={temSrcset ? (sizes ?? img.sizes) : undefined}
       width={img.width}
       height={img.height}

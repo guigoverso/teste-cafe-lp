@@ -12,3 +12,9 @@ Requer Node 22.12+ (ex.: `fnm exec --using=26.13.0 -- bash -c "npm install && np
 Variáveis: `PORT`, `TRUST_PROXY` (número de proxies à frente, padrão 0), `CSP_REPORT_ONLY=1` (CSP em modo relatório, só para o script de hashes).
 
 Copy em `src/content/copy.ts`; imagens em `src/content/images.json`. Tudo que está como `[CONFIRMAR: ...]` depende do cliente.
+
+## Prévia no GitHub Pages
+
+O workflow `.github/workflows/pages.yml` publica uma prévia estática a cada push na `main`, com `BASE_PATH=/<nome-do-repo>/`.
+O Pages não roda o servidor Express: o formulário de reservas **não funciona** na prévia. Para produção, use uma hospedagem com Node (`npm start`).
+Para testar localmente no Git Bash: `MSYS_NO_PATHCONV=1 BASE_PATH=/teste-cafe-lp/ npm run build`.

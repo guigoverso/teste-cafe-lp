@@ -1,6 +1,7 @@
 // Servidor de produção: serve dist/ e recebe pedidos de reserva em POST /api/lead.
 import express from 'express'
 import helmet from 'helmet'
+import compression from 'compression'
 import { rateLimit } from 'express-rate-limit'
 import { z } from 'zod'
 import { existsSync, readFileSync } from 'node:fs'
@@ -127,6 +128,9 @@ app.use(
     strictTransportSecurity: { maxAge: 31_536_000, includeSubDomains: true },
   }),
 )
+
+// gzip/brotli para HTML, CSS, JS e JSON (as imagens WebP já vêm comprimidas).
+app.use(compression())
 
 const leadLimiter = rateLimit({
   windowMs: 60_000,

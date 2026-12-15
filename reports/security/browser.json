@@ -1,0 +1,37 @@
+{
+  "cookies": [],
+  "documentCookie": "",
+  "honeypot": {
+    "existe": true,
+    "tabIndex": -1,
+    "autocomplete": "off",
+    "ariaHiddenPai": true,
+    "rect": {
+      "x": -10000,
+      "y": 6992.328125,
+      "w": 189,
+      "h": 31.59375
+    }
+  },
+  "frontNomeScript": {
+    "requisicoesEnviadas": 0,
+    "erroVisivel": [
+      "Informe seu nome (2 a 80 letras)."
+    ]
+  },
+  "frontPayloadObs": {
+    "status": 201,
+    "corpoResposta": "{\"ok\":true}",
+    "scriptsInjetados": 0
+  },
+  "dialogs": [],
+  "iframe": {
+    "frameUrl": null,
+    "conteudoFrame": null,
+    "carregouConteudo": false,
+    "console": [
+      "[error] Framing 'http://localhost:3001/' violates the following Content Security Policy directive: \"frame-ancestors 'none'\". The request has been blocked.\n"
+    ]
+  },
+  "consoleHome": []
+}

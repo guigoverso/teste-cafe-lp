@@ -1,0 +1,10 @@
+#1 400 RateLimit="5-in-1min"; r=4; t=60 {"ok":false,"error":"dados_invalidos","campos":["nome","whatsapp","data","horario","pessoas","consentimento"]}
+#2 400 RateLimit="5-in-1min"; r=3; t=60 {"ok":false,"error":"dados_invalidos","campos":["nome","whatsapp","data","horario","pessoas","consentimento"]}
+#3 400 RateLimit="5-in-1min"; r=2; t=60 {"ok":false,"error":"dados_invalidos","campos":["nome","whatsapp","data","horario","pessoas","consentimento"]}
+#4 400 RateLimit="5-in-1min"; r=1; t=60 {"ok":false,"error":"dados_invalidos","campos":["nome","whatsapp","data","horario","pessoas","consentimento"]}
+#5 400 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"dados_invalidos","campos":["nome","whatsapp","data","horario","pessoas","consentimento"]}
+#6 429 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"muitas_requisicoes"}
+#7 429 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"muitas_requisicoes"}
+#8 429 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"muitas_requisicoes"}
+#9 429 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"muitas_requisicoes"}
+#10 429 RateLimit="5-in-1min"; r=0; t=60 {"ok":false,"error":"muitas_requisicoes"}

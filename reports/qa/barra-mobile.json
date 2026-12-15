@@ -1,0 +1,94 @@
+{
+  "768": {
+    "display": "none",
+    "barra": {
+      "x": 0,
+      "w": 0,
+      "bottom": 0
+    },
+    "botoes": [
+      {
+        "texto": "Reservar",
+        "x": 0,
+        "w": 0,
+        "h": 0
+      }
+    ]
+  },
+  "375-um-botao": {
+    "display": "grid",
+    "barra": {
+      "x": 0,
+      "w": 375,
+      "bottom": 812
+    },
+    "botoes": [
+      {
+        "texto": "Reservar",
+        "x": 12,
+        "w": 351,
+        "h": 48
+      }
+    ]
+  },
+  "375-dois-botoes": {
+    "display": "grid",
+    "barra": {
+      "x": 0,
+      "w": 375,
+      "bottom": 812
+    },
+    "botoes": [
+      {
+        "texto": "Reservar",
+        "x": 12,
+        "w": 172,
+        "h": 48
+      },
+      {
+        "texto": "WhatsApp (teste)",
+        "x": 192,
+        "w": 172,
+        "h": 48
+      }
+    ]
+  },
+  "320-um-botao": {
+    "display": "grid",
+    "barra": {
+      "x": 0,
+      "w": 320,
+      "bottom": 812
+    },
+    "botoes": [
+      {
+        "texto": "Reservar",
+        "x": 12,
+        "w": 296,
+        "h": 48
+      }
+    ]
+  },
+  "320-dois-botoes": {
+    "display": "grid",
+    "barra": {
+      "x": 0,
+      "w": 320,
+      "bottom": 812
+    },
+    "botoes": [
+      {
+        "texto": "Reservar",
+        "x": 12,
+        "w": 144,
+        "h": 62
+      },
+      {
+        "texto": "WhatsApp (teste)",
+        "x": 164,
+        "w": 144,
+        "h": 62
+      }
+    ]
+  }
+}

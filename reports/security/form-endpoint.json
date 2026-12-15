@@ -1,0 +1,98 @@
+[
+  {
+    "caso": "valido (baseline)",
+    "status": 201,
+    "esperado": 201,
+    "ok": true,
+    "gravouLinhas": 1,
+    "resposta": "{\"ok\":true}"
+  },
+  {
+    "caso": "nome <script>",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"nome\"]}"
+  },
+  {
+    "caso": "nome 1' OR '1'='1",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"nome\"]}"
+  },
+  {
+    "caso": "nome com apostrofo + observacoes com payloads",
+    "status": 201,
+    "esperado": 201,
+    "ok": true,
+    "gravouLinhas": 1,
+    "resposta": "{\"ok\":true}"
+  },
+  {
+    "caso": "corpo vazio {}",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"nome\",\"whatsapp\",\"data\",\"horario\",\"pessoas\",\"consentimento\"]}"
+  },
+  {
+    "caso": "campo extra (strict)",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[]}"
+  },
+  {
+    "caso": "pessoas 999, horario 03:00, data passada",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"data\",\"horario\",\"pessoas\"]}"
+  },
+  {
+    "caso": "consentimento false",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"consentimento\"]}"
+  },
+  {
+    "caso": "honeypot preenchido",
+    "status": 200,
+    "esperado": 200,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":true}"
+  },
+  {
+    "caso": "email invalido <script>",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\",\"campos\":[\"email\"]}"
+  },
+  {
+    "caso": "corpo array",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\"}"
+  },
+  {
+    "caso": "content-type text/plain",
+    "status": 400,
+    "esperado": 400,
+    "ok": true,
+    "gravouLinhas": 0,
+    "resposta": "{\"ok\":false,\"error\":\"dados_invalidos\"}"
+  }
+]

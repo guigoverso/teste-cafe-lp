@@ -1,0 +1,365 @@
+{
+  "lp-whatsIcon": {
+    "temSvg": false
+  },
+  "lp-icoEmBotao": [
+    {
+      "variante": "btn-primary",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(61, 43, 34)",
+      "corIcone": "rgb(255, 255, 255)",
+      "stroke": "rgb(255, 255, 255)"
+    },
+    {
+      "variante": "btn-secondary",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(74, 90, 60)",
+      "corIcone": "rgb(255, 255, 255)",
+      "stroke": "rgb(255, 255, 255)"
+    },
+    {
+      "variante": "btn-ghost",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgba(0, 0, 0, 0)",
+      "corIcone": "rgb(61, 43, 34)",
+      "stroke": "rgb(61, 43, 34)"
+    },
+    {
+      "variante": "btn-light",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgb(239, 230, 218)",
+      "corIcone": "rgb(61, 43, 34)",
+      "stroke": "rgb(61, 43, 34)"
+    }
+  ],
+  "lp-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "736.7px, 273.3px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "736.7px, 273.3px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "987.9px, 22.1px",
+          "off": "0px"
+        },
+        {
+          "dash": "911px, 99px",
+          "off": "0px"
+        },
+        {
+          "dash": "762.9px, 247.1px",
+          "off": "0px"
+        },
+        {
+          "dash": "543.7px, 466.3px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "987.8px, 22.2px",
+          "off": "0px"
+        },
+        {
+          "dash": "910.7px, 99.3px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "lp-reduced-whatsIcon": {
+    "temSvg": false
+  },
+  "lp-reduced-icoEmBotao": [
+    {
+      "variante": "btn-primary",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(61, 43, 34)",
+      "corIcone": "rgb(255, 255, 255)",
+      "stroke": "rgb(255, 255, 255)"
+    },
+    {
+      "variante": "btn-secondary",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(74, 90, 60)",
+      "corIcone": "rgb(255, 255, 255)",
+      "stroke": "rgb(255, 255, 255)"
+    },
+    {
+      "variante": "btn-ghost",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgba(0, 0, 0, 0)",
+      "corIcone": "rgb(61, 43, 34)",
+      "stroke": "rgb(61, 43, 34)"
+    },
+    {
+      "variante": "btn-light",
+      "svgClass": "ico draw _brandIco_17l12_39",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgb(239, 230, 218)",
+      "corIcone": "rgb(61, 43, 34)",
+      "stroke": "rgb(61, 43, 34)"
+    }
+  ],
+  "lp-reduced-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "none",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "none",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "mockup-whatsIcon": {
+    "temSvg": true,
+    "botao": "btn btn-secondary | Reservar pelo WhatsApp | bg rgb(74, 90, 60) | color rgb(255, 255, 255)",
+    "cls": null,
+    "w": 22,
+    "h": 22,
+    "stroke": "none",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "filhos": [
+      {
+        "tag": "path",
+        "d": "M24 6a18 18 0 0 0-15.6 27L6 42",
+        "dash": "none",
+        "stroke": "rgb(255, 255, 255)",
+        "sw": "1.75px"
+      },
+      {
+        "tag": "path",
+        "d": "M18 16c0 8 6 14 14 14l2-4-4-2-",
+        "dash": "none",
+        "stroke": "rgb(255, 255, 255)",
+        "sw": "1.75px"
+      }
+    ],
+    "html": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 6a18 18 0 0 0-15.6 27L6 42l9.3-2.4A18 18 0 1 0 24 6z\"></path><path d=\"M18 16c0 8 6 14 14 14l2-4-4-2-2 2c-2-1-4-3-5-5l2-2-2-4z\"></path></svg>"
+  },
+  "mockup-icoEmBotao": [
+    {
+      "variante": "btn-primary",
+      "svgClass": "ico draw",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(61, 43, 34)",
+      "corIcone": "rgb(74, 90, 60)",
+      "stroke": "rgb(74, 90, 60)"
+    },
+    {
+      "variante": "btn-secondary",
+      "svgClass": "ico draw",
+      "corBotao": "rgb(255, 255, 255)",
+      "fundo": "rgb(74, 90, 60)",
+      "corIcone": "rgb(74, 90, 60)",
+      "stroke": "rgb(74, 90, 60)"
+    },
+    {
+      "variante": "btn-ghost",
+      "svgClass": "ico draw",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgba(0, 0, 0, 0)",
+      "corIcone": "rgb(74, 90, 60)",
+      "stroke": "rgb(74, 90, 60)"
+    },
+    {
+      "variante": "btn-light",
+      "svgClass": "ico draw",
+      "corBotao": "rgb(61, 43, 34)",
+      "fundo": "rgb(239, 230, 218)",
+      "corIcone": "rgb(74, 90, 60)",
+      "stroke": "rgb(74, 90, 60)"
+    }
+  ],
+  "mockup-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "745px, 265px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "745px, 265px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "988.2px, 21.8px",
+          "off": "0px"
+        },
+        {
+          "dash": "911.8px, 98.2px",
+          "off": "0px"
+        },
+        {
+          "dash": "764.2px, 245.8px",
+          "off": "0px"
+        },
+        {
+          "dash": "545.6px, 464.4px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "988.2px, 21.8px",
+          "off": "0px"
+        },
+        {
+          "dash": "911.6px, 98.4px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "focoBtnHeader": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px 0px 6px",
+  "focoCtaFinal": "rgb(61, 43, 34) 0px 0px 0px 3px, rgb(239, 230, 218) 0px 0px 0px 6px"
+}

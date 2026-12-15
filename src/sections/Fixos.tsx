@@ -9,9 +9,11 @@ export function Fixos() {
   return (
     <>
       {!linkPendente(wa.href) && (
-        <a className={s.float} href={wa.href} target="_blank" rel="noopener noreferrer" aria-label={`${wa.label} (abre em nova aba)`}>
-          <StrokeIcon name="whatsapp" />
-        </a>
+        <aside aria-label={wa.label}>
+          <a className={s.float} href={wa.href} target="_blank" rel="noopener noreferrer" aria-label={`${wa.label} (abre em nova aba)`}>
+            <StrokeIcon name="whatsapp" />
+          </a>
+        </aside>
       )}
       <nav aria-label={fixos.barraMobileLabel} className={s.bar}>
         {fixos.barraMobile.map((c, i) => (

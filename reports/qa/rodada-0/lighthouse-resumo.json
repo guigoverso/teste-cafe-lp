@@ -1,0 +1,62 @@
+{
+  "mobile": {
+    "scores": {
+      "performance": 83,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "FCP": "3.0 s",
+    "LCP": "3.8 s",
+    "TBT": "10 ms",
+    "CLS": "0.042",
+    "SI": "3.0 s",
+    "renderBlocking": [
+      "http://localhost:3000/assets/index-C6ftWMNI.css (302ms)"
+    ],
+    "lcpElement": "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-H1\",\"path\":\"1,HTML,1,BODY,0,DIV,2,MAIN,0,SECTION,0,DIV,0,DIV,1,H1\",\"selector\":\"section#hero > div.container > div._copy_bfofw_13 > h1#hero-titulo\",\"boundingRect\":{\"top\":151",
+    "falhas": [
+      "first-contentful-paint: First Contentful Paint — 3.0 s",
+      "largest-contentful-paint: Largest Contentful Paint — 3.8 s",
+      "interactive: Time to Interactive — 3.9 s",
+      "largest-contentful-paint-element: Largest Contentful Paint element — 3,770 ms",
+      "render-blocking-resources: Eliminate render-blocking resources — Est savings of 600 ms",
+      "unused-javascript: Reduce unused JavaScript — Est savings of 139 KiB",
+      "uses-text-compression: Enable text compression — Est savings of 234 KiB",
+      "uses-responsive-images: Properly size images — Est savings of 67 KiB",
+      "forced-reflow-insight: Forced reflow",
+      "image-delivery-insight: Improve image delivery — Est savings of 134 KiB",
+      "network-dependency-tree-insight: Network dependency tree",
+      "render-blocking-insight: Render blocking requests — Est savings of 600 ms"
+    ]
+  },
+  "desktop": {
+    "scores": {
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "FCP": "0.6 s",
+    "LCP": "0.7 s",
+    "TBT": "0 ms",
+    "CLS": "0.137",
+    "SI": "0.6 s",
+    "renderBlocking": [
+      "http://localhost:3000/assets/index-C6ftWMNI.css (83ms)"
+    ],
+    "lcpElement": "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,0,DIV,2,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,IMG\",\"selector\":\"div.container > div._visual_bfofw_51 > div.arch > img\",\"boundingRect\":{\"top\":150,\"bot",
+    "falhas": [
+      "cumulative-layout-shift: Cumulative Layout Shift — 0.137",
+      "layout-shifts: Avoid large layout shifts — 1 layout shift found",
+      "render-blocking-resources: Eliminate render-blocking resources — Est savings of 120 ms",
+      "unused-javascript: Reduce unused JavaScript — Est savings of 139 KiB",
+      "uses-text-compression: Enable text compression — Est savings of 234 KiB",
+      "uses-responsive-images: Properly size images — Est savings of 14 KiB",
+      "cls-culprits-insight: Layout shift culprits",
+      "image-delivery-insight: Improve image delivery — Est savings of 14 KiB",
+      "network-dependency-tree-insight: Network dependency tree",
+      "render-blocking-insight: Render blocking requests — Est savings of 120 ms"
+    ]
+  }
+}

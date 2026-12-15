@@ -1,0 +1,308 @@
+{
+  "lp-whatsIcon": {
+    "temSvg": true,
+    "cls": "ico",
+    "w": 22,
+    "h": 22,
+    "stroke": "none",
+    "color": "rgb(74, 90, 60)",
+    "fill": "rgb(0, 0, 0)",
+    "filhos": [
+      {
+        "tag": "path",
+        "d": "M24 6a18 18 0 0 0-15.6 27L6 42",
+        "dash": "none",
+        "stroke": "rgb(74, 90, 60)",
+        "sw": "1.75px"
+      },
+      {
+        "tag": "path",
+        "d": "M18 16c0 8 6 14 14 14l2-4-4-2-",
+        "dash": "none",
+        "stroke": "rgb(74, 90, 60)",
+        "sw": "1.75px"
+      }
+    ],
+    "html": "<svg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M24 6a18 18 0 0 0-15.6 27L6 42l9.3-2.4A18 18 0 1 0 24 6z\"></path><path d=\"M18 16c0 8 6 14 14 14l2-4-4-2-2 2c-2-1-4-3-5-5l2-2-2-4z\"></path></svg>"
+  },
+  "lp-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "736.7px, 273.3px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "736.7px, 273.3px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "993.3px, 16.7px",
+          "off": "0px"
+        },
+        {
+          "dash": "926.8px, 83.2px",
+          "off": "0px"
+        },
+        {
+          "dash": "789.2px, 220.8px",
+          "off": "0px"
+        },
+        {
+          "dash": "580.5px, 429.5px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "993.2px, 16.8px",
+          "off": "0px"
+        },
+        {
+          "dash": "926.6px, 83.4px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "lp-reduced-whatsIcon": {
+    "temSvg": true,
+    "cls": "ico",
+    "w": 22,
+    "h": 22,
+    "stroke": "none",
+    "color": "rgb(74, 90, 60)",
+    "fill": "rgb(0, 0, 0)",
+    "filhos": [
+      {
+        "tag": "path",
+        "d": "M24 6a18 18 0 0 0-15.6 27L6 42",
+        "dash": "none",
+        "stroke": "rgb(74, 90, 60)",
+        "sw": "1.75px"
+      },
+      {
+        "tag": "path",
+        "d": "M18 16c0 8 6 14 14 14l2-4-4-2-",
+        "dash": "none",
+        "stroke": "rgb(74, 90, 60)",
+        "sw": "1.75px"
+      }
+    ],
+    "html": "<svg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M24 6a18 18 0 0 0-15.6 27L6 42l9.3-2.4A18 18 0 1 0 24 6z\"></path><path d=\"M18 16c0 8 6 14 14 14l2-4-4-2-2 2c-2-1-4-3-5-5l2-2-2-4z\"></path></svg>"
+  },
+  "lp-reduced-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "none",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "none",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "mockup-whatsIcon": {
+    "temSvg": true,
+    "cls": null,
+    "w": 22,
+    "h": 22,
+    "stroke": "none",
+    "color": "rgb(255, 255, 255)",
+    "fill": "rgb(0, 0, 0)",
+    "filhos": [
+      {
+        "tag": "path",
+        "d": "M24 6a18 18 0 0 0-15.6 27L6 42",
+        "dash": "none",
+        "stroke": "rgb(255, 255, 255)",
+        "sw": "1.75px"
+      },
+      {
+        "tag": "path",
+        "d": "M18 16c0 8 6 14 14 14l2-4-4-2-",
+        "dash": "none",
+        "stroke": "rgb(255, 255, 255)",
+        "sw": "1.75px"
+      }
+    ],
+    "html": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 6a18 18 0 0 0-15.6 27L6 42l9.3-2.4A18 18 0 1 0 24 6z\"></path><path d=\"M18 16c0 8 6 14 14 14l2-4-4-2-2 2c-2-1-4-3-5-5l2-2-2-4z\"></path></svg>"
+  },
+  "mockup-linha": [
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "745px, 265px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "none",
+      "paths": [
+        {
+          "dash": "745px, 265px",
+          "off": "0px"
+        },
+        {
+          "dash": "0px, 12px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "988.4px, 21.6px",
+          "off": "0px"
+        },
+        {
+          "dash": "912.3px, 97.7px",
+          "off": "0px"
+        },
+        {
+          "dash": "765px, 245px",
+          "off": "0px"
+        },
+        {
+          "dash": "546.6px, 463.4px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        }
+      ]
+    },
+    {
+      "display": "block",
+      "paths": [
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "1000px, 0px",
+          "off": "0px"
+        },
+        {
+          "dash": "988.3px, 21.7px",
+          "off": "0px"
+        },
+        {
+          "dash": "912px, 98px",
+          "off": "0px"
+        }
+      ]
+    }
+  ],
+  "focoBtnHeader": "rgb(239, 230, 218) 0px 0px 0px 3px, rgb(74, 90, 60) 0px 0px 0px 6px",
+  "focoCtaFinal": "rgb(61, 43, 34) 0px 0px 0px 3px, rgb(239, 230, 218) 0px 0px 0px 6px"
+}

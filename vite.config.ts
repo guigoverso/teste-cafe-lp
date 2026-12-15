@@ -6,6 +6,18 @@ import type { HtmlTagDescriptor, Plugin } from 'vite'
 
 const IMAGES_JSON = fileURLToPath(new URL('./src/content/images.json', import.meta.url))
 
+// Caminho base do site. "/" no servidor Express; no GitHub Pages, BASE_PATH=/teste-cafe-lp/.
+const BASE = (() => {
+  const b = process.env.BASE_PATH?.trim() || '/'
+  return (b.startsWith('/') ? b : `/${b}`).replace(/\/?$/, '/')
+})()
+const comBase = (url: string) => (url.startsWith('/') ? BASE + url.slice(1) : url)
+const srcsetComBase = (srcset: string) =>
+  srcset
+    .split(',')
+    .map((p) => p.trim().replace(/^\S+/, (u) => comBase(u)))
+    .join(', ')
+
 type Entrada = { src?: string; srcset?: string; sizes?: string }
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
@@ -31,9 +43,9 @@ function heroPreload(): Plugin {
           attrs: {
             rel: 'preload',
             as: 'image',
-            href: attr(src),
+            href: attr(comBase(src)),
             fetchpriority: 'high',
-            ...(hero.srcset?.trim() ? { imagesrcset: attr(hero.srcset), imagesizes: attr(hero.sizes ?? '100vw') } : {}),
+            ...(hero.srcset?.trim() ? { imagesrcset: attr(srcsetComBase(hero.srcset)), imagesizes: attr(hero.sizes ?? '100vw') } : {}),
           },
           injectTo: 'head',
         },
@@ -42,7 +54,7 @@ function heroPreload(): Plugin {
       if (site && /^https:\/\//.test(site)) {
         tags.push({
           tag: 'meta',
-          attrs: { property: 'og:image', content: attr(`${site}/images/og-hero-1.jpg`) },
+          attrs: { property: 'og:image', content: attr(`${site}${comBase('/images/og-hero-1.jpg')}`) },
           injectTo: 'head',
         })
       }
@@ -68,7 +80,7 @@ function fontPreload(): Plugin {
           .filter((nome) => FONTES_PRELOAD.some((re) => re.test(nome)))
           .map<HtmlTagDescriptor>((nome) => ({
             tag: 'link',
-            attrs: { rel: 'preload', as: 'font', type: 'font/woff2', href: `/${nome}`, crossorigin: '' },
+            attrs: { rel: 'preload', as: 'font', type: 'font/woff2', href: `${BASE}${nome}`, crossorigin: '' },
             injectTo: 'head',
           }))
       },
@@ -78,6 +90,7 @@ function fontPreload(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: BASE,
   plugins: [react(), heroPreload(), fontPreload()],
   server: {
     proxy: {

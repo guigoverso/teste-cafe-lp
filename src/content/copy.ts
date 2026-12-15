@@ -317,7 +317,7 @@ export const rodape = {
   ] as Cta[],
   cnpj: 'CNPJ [CONFIRMAR, opcional]',
   // Página estática em public/privacidade.html. TODO: [CONFIRMAR] texto revisado/aprovado pelo cliente.
-  politica: { label: 'Política de privacidade', href: '/privacidade.html' } as Cta,
+  politica: { label: 'Política de privacidade', href: `${import.meta.env.BASE_URL}privacidade.html` } as Cta,
   copyright: `© ${new Date().getFullYear()} ${marca.nome}. Todos os direitos reservados.`,
   creditosLink: 'Créditos das imagens',
   creditosResumo: 'Fotos: Pixabay (Pixabay Content License).',

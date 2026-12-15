@@ -1,0 +1,23 @@
+HTTP/1.1 400 Bad Request
+Content-Security-Policy: default-src 'self';script-src 'self';script-src-attr 'none';style-src 'self';img-src 'self' data:;font-src 'self';connect-src 'self';object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'none'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: DENY
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+RateLimit: "5-in-1min"; r=4; t=60
+RateLimit-Policy: "5-in-1min"; q=5; w=60; pk=:YmIwY2Q1MTM2YWU1:
+Content-Type: application/json; charset=utf-8
+Content-Length: 38
+ETag: W/"26-80JxaA8rKVUSdxLU62er9nfPvSA"
+Date: Tue, 15 Dec 2026 00:11:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"ok":false,"error":"dados_invalidos"}
