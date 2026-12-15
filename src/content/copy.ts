@@ -18,6 +18,15 @@ export const links = {
 
 export type Cta = { label: string; href: string; externo?: boolean }
 
+/**
+ * true enquanto o href depende de dado do cliente ([CONFIRMAR: ...], inclusive codificado
+ * em URL, como no número do WhatsApp). Links pendentes não são renderizados como link:
+ * botões somem e links de texto viram texto simples, até o dado ser preenchido aqui.
+ */
+export function linkPendente(href: string): boolean {
+  return /\[CONFIRMAR|%5BCONFIRMAR/i.test(href)
+}
+
 export const marca = {
   nome: '[CONFIRMAR: nome da cafeteria]',
   tagline: 'Café especial · Campinas',
@@ -307,8 +316,8 @@ export const rodape = {
     { label: 'E-mail [CONFIRMAR]', href: 'mailto:[CONFIRMAR: e-mail]' },
   ] as Cta[],
   cnpj: 'CNPJ [CONFIRMAR, opcional]',
-  // TODO: [CONFIRMAR] política de privacidade (LGPD) redigida/aprovada pelo cliente.
-  politica: { label: 'Política de privacidade', href: '/privacidade' } as Cta,
+  // Página estática em public/privacidade.html. TODO: [CONFIRMAR] texto revisado/aprovado pelo cliente.
+  politica: { label: 'Política de privacidade', href: '/privacidade.html' } as Cta,
   copyright: `© ${new Date().getFullYear()} ${marca.nome}. Todos os direitos reservados.`,
   creditosLink: 'Créditos das imagens',
   creditosResumo: 'Fotos: Pixabay (Pixabay Content License).',

@@ -62,11 +62,14 @@
 
 .map strong {
   font-size: 1rem;
+}
+
+a.map strong {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.map:hover {
+a.map:hover {
   background-color: var(--color-white);
 }
 

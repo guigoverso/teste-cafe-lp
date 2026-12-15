@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { localizacao } from '../content/copy'
+import { linkPendente, localizacao } from '../content/copy'
 import { CtaLink } from '../components/CtaLink'
 import { ShapedImg } from '../components/ShapedImg'
 import { StrokeIcon } from '../components/StrokeIcon'
@@ -41,13 +41,21 @@ export function Localizacao() {
         </div>
         <div className={s.visual}>
           <ShapedImg slot="localizacao-1" shape="arch" className={s.arch} />
-          {/* Sem iframe: a CSP não libera frame-src. O cartão leva ao Google Maps. */}
-          <a className={s.map} href={mapa.href} target="_blank" rel="noopener noreferrer">
-            <StrokeIcon name="pin" />
-            <strong>{localizacao.mapaCartao.titulo}</strong>
-            <span>{localizacao.mapaCartao.endereco}</span>
-            <span className="visually-hidden"> (abre em nova aba)</span>
-          </a>
+          {/* Sem iframe: a CSP não libera frame-src. O cartão leva ao Google Maps (quando o link existir). */}
+          {linkPendente(mapa.href) ? (
+            <div className={s.map}>
+              <StrokeIcon name="pin" />
+              <strong>{localizacao.mapaCartao.titulo}</strong>
+              <span>{localizacao.mapaCartao.endereco}</span>
+            </div>
+          ) : (
+            <a className={s.map} href={mapa.href} target="_blank" rel="noopener noreferrer">
+              <StrokeIcon name="pin" />
+              <strong>{localizacao.mapaCartao.titulo}</strong>
+              <span>{localizacao.mapaCartao.endereco}</span>
+              <span className="visually-hidden"> (abre em nova aba)</span>
+            </a>
+          )}
         </div>
       </div>
     </section>

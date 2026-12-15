@@ -1,4 +1,4 @@
-import { fixos } from '../content/copy'
+import { fixos, linkPendente } from '../content/copy'
 import { CtaLink } from '../components/CtaLink'
 import { StrokeIcon } from '../components/StrokeIcon'
 import s from './Fixos.module.css'
@@ -8,9 +8,11 @@ export function Fixos() {
   const wa = fixos.whatsappFlutuante
   return (
     <>
-      <a className={s.float} href={wa.href} target="_blank" rel="noopener noreferrer" aria-label={`${wa.label} (abre em nova aba)`}>
-        <StrokeIcon name="whatsapp" />
-      </a>
+      {!linkPendente(wa.href) && (
+        <a className={s.float} href={wa.href} target="_blank" rel="noopener noreferrer" aria-label={`${wa.label} (abre em nova aba)`}>
+          <StrokeIcon name="whatsapp" />
+        </a>
+      )}
       <nav aria-label={fixos.barraMobileLabel} className={s.bar}>
         {fixos.barraMobile.map((c, i) => (
           <CtaLink key={c.label} cta={c} variant={i === 0 ? 'primary' : 'secondary'} />

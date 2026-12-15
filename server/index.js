@@ -177,6 +177,7 @@ app.use('/api', (_req, res) => {
 app.use(
   express.static(DIST, {
     index: 'index.html',
+    extensions: ['html'], // /privacidade -> privacidade.html
     dotfiles: 'ignore',
     setHeaders: (res, filePath) => {
       if (filePath.includes(`${path.sep}assets${path.sep}`)) {

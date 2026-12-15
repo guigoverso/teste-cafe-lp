@@ -1,4 +1,4 @@
-import type { Cta } from '../content/copy'
+import { linkPendente, type Cta } from '../content/copy'
 import { StrokeIcon } from './StrokeIcon'
 
 export type BtnVariant = 'primary' | 'secondary' | 'ghost' | 'light'
@@ -13,6 +13,9 @@ type Props = {
 }
 
 export function CtaLink({ cta, variant, className, whatsappIcon }: Props) {
+  // Destino ainda sem o dado do cliente: botão não aparece; link de texto vira texto simples.
+  if (linkPendente(cta.href)) return variant ? null : <span className={className}>{cta.label}</span>
+
   const cls = [variant ? `btn btn-${variant}` : '', className ?? ''].filter(Boolean).join(' ') || undefined
   const ehWhatsapp = cta.href.startsWith('https://wa.me/')
   const icone = whatsappIcon ?? (Boolean(variant) && ehWhatsapp)
